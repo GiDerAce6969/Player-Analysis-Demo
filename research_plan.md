@@ -1,6 +1,6 @@
 # Research Plan: New-Player Early Experience Study
 
-**Status:** demo plan for a fictional study. **Owner:** _[your name]_ **Version:** 1.0
+**Status:** demo plan for a fictional study. **Owner:** Lim Sean Shen **Version:** 1.0
 
 ## 1. Business context and decision
 A (fictional) open-world action RPG is preparing a major update and a marketing push. Product leads want to know
