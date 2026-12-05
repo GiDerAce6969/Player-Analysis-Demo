@@ -1,0 +1,601 @@
+respondent_id,latent_segment,platform,region,weeks_played,motive_exploration,motive_story,motive_combat,motive_collection,motive_social,onboarding_satisfaction,tutorial_clarity,likelihood_to_recommend,churn_intent,open_feedback,true_theme
+R0001,Combat-optimizer,PC,SE Asia,5,2,3,5,2,2,3,4,9,3,Runs choppy on my device after a while.,performance_technical
+R0002,Story-seeker,PC,Europe,1,2,5,2,3,3,4,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0003,Explorer,Mobile,North America,4,5,4,3,2,2,3,3,8,4,Honestly can't tell what's worth paying for.,monetization
+R0004,Story-seeker,Mobile,North America,7,3,5,2,3,3,4,4,6,2,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0005,Explorer,PC,Europe,1,5,2,3,1,2,5,3,9,3,Too many unskippable cutscenes at the start.,pacing
+R0006,Collector,PC,SE Asia,8,2,2,3,5,4,4,4,7,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0007,Combat-optimizer,Mobile,Europe,2,3,2,5,3,3,3,1,5,2,Pretty good overall.,other_vague
+R0008,Combat-optimizer,Mobile,North America,4,2,3,4,4,2,4,1,9,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0009,Combat-optimizer,Mobile,Europe,7,2,3,5,4,3,4,4,9,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0010,Collector,Mobile,SE Asia,1,3,2,3,4,2,5,5,10,1,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0011,Story-seeker,Mobile,Europe,3,3,4,2,4,3,3,3,10,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0012,Explorer,Mobile,Japan/Korea,6,4,2,4,2,3,3,3,6,4,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0013,Collector,Mobile,SE Asia,3,3,4,3,5,3,4,4,10,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0014,Explorer,Mobile,SE Asia,3,5,3,3,4,2,3,3,8,4,Camera controls fought me during fights.,ui_controls
+R0015,Explorer,PC,SE Asia,7,4,2,2,2,2,3,4,9,4,It's fine I guess.,other_vague
+R0016,Explorer,Mobile,Europe,1,4,3,3,3,2,5,2,9,1,Camera controls fought me during fights.,ui_controls
+R0017,Explorer,PC,SE Asia,3,4,3,1,2,2,3,4,4,2,The opening drags before I get to actually play.,pacing
+R0018,Explorer,Mobile,SE Asia,3,4,4,5,2,2,3,4,8,3,Moving around felt clunky with my thumbs.,ui_controls
+R0019,Explorer,Mobile,North America,8,4,3,2,3,3,3,3,8,3,Too many unskippable cutscenes at the start.,pacing
+R0020,Story-seeker,Mobile,SE Asia,7,2,4,3,3,3,3,3,8,3,Camera controls fought me during fights.,ui_controls
+R0021,Story-seeker,Mobile,North America,4,3,5,1,3,3,4,5,6,3,The opening drags before I get to actually play.,pacing
+R0022,Combat-optimizer,PC,SE Asia,4,2,3,5,4,4,4,3,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0023,Explorer,Mobile,Japan/Korea,6,5,3,4,3,4,2,3,9,4,Runs choppy on my device after a while.,performance_technical
+R0024,Explorer,Mobile,Europe,6,4,3,3,3,3,4,5,5,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0025,Explorer,Console,SE Asia,6,5,4,2,3,3,3,4,7,3,Pretty good overall.,other_vague
+R0026,Story-seeker,Mobile,Europe,6,3,5,2,2,3,4,4,9,5,Camera controls fought me during fights.,ui_controls
+R0027,Combat-optimizer,Mobile,Europe,1,2,2,5,2,2,4,3,6,1,Felt nudged to open my wallet early.,monetization
+R0028,Collector,Mobile,North America,7,3,3,4,5,4,4,3,9,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0029,Combat-optimizer,Console,SE Asia,7,2,1,3,3,4,5,3,10,2,I'm worried about spending too much chasing one character.,monetization
+R0030,Explorer,PC,North America,1,3,2,3,3,4,4,4,5,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0031,Explorer,Mobile,Japan/Korea,5,4,3,3,2,3,2,4,6,5,Moving around felt clunky with my thumbs.,ui_controls
+R0032,Story-seeker,Mobile,SE Asia,4,4,5,2,3,3,4,3,6,1,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0033,Story-seeker,PC,SE Asia,5,4,5,2,3,2,4,5,7,3,Felt like I was watching more than playing for the first evening.,pacing
+R0034,Story-seeker,PC,North America,5,4,5,3,3,2,5,5,10,2,Progression felt slow in the first few days.,pacing
+R0035,Explorer,Mobile,North America,2,5,2,3,1,1,2,1,5,5,Loading times between areas are too long.,performance_technical
+R0036,Combat-optimizer,PC,North America,6,2,2,5,3,4,4,5,7,2,It's fine I guess.,other_vague
+R0037,Explorer,Mobile,North America,3,5,3,4,3,3,3,4,5,4,Felt like I was watching more than playing for the first evening.,pacing
+R0038,Story-seeker,PC,SE Asia,5,2,3,2,3,2,3,5,8,3,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0039,Combat-optimizer,Mobile,Europe,7,4,2,4,2,2,2,3,7,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0040,Explorer,Mobile,North America,2,4,3,3,3,1,4,2,10,4,Game crashed twice during the first session.,performance_technical
+R0041,Combat-optimizer,Mobile,Europe,8,2,2,4,4,4,5,2,10,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0042,Explorer,Console,Europe,1,4,3,2,3,3,5,3,8,3,I'm worried about spending too much chasing one character.,monetization
+R0043,Explorer,PC,Japan/Korea,6,3,3,2,3,1,5,4,9,3,"Not sure yet, still trying it out.",other_vague
+R0044,Explorer,PC,North America,4,5,3,3,2,2,5,5,9,1,Progression felt slow in the first few days.,pacing
+R0045,Explorer,PC,Japan/Korea,6,4,2,3,3,1,4,4,9,1,Felt like I was watching more than playing for the first evening.,pacing
+R0046,Collector,Mobile,Europe,8,4,3,4,4,4,4,3,6,3,Loading times between areas are too long.,performance_technical
+R0047,Collector,PC,SE Asia,1,2,2,3,4,1,3,5,8,5,Waiting forever between zones.,performance_technical
+R0048,Combat-optimizer,PC,Japan/Korea,3,2,3,5,4,3,3,4,10,3,Looks nice.,other_vague
+R0049,Story-seeker,Mobile,North America,8,3,5,1,2,2,3,4,7,2,The menus feel cramped on my phone screen.,ui_controls
+R0050,Combat-optimizer,Mobile,Japan/Korea,2,2,3,4,3,3,3,2,5,4,Runs choppy on my device after a while.,performance_technical
+R0051,Explorer,Mobile,Japan/Korea,4,5,1,2,2,3,2,4,6,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0052,Explorer,PC,Europe,6,5,4,2,1,3,4,5,10,3,Download size was huge for what I got up front.,performance_technical
+R0053,Collector,Mobile,SE Asia,2,3,3,2,5,4,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls
+R0054,Explorer,PC,North America,1,3,3,2,2,4,5,4,10,1,Camera controls fought me during fights.,ui_controls
+R0055,Story-seeker,Mobile,Japan/Korea,1,2,5,2,4,3,3,2,7,2,Voice acting and dialogue pulled me in.,story_characters
+R0056,Combat-optimizer,Mobile,SE Asia,2,1,2,5,4,4,3,3,9,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0057,Story-seeker,Mobile,Japan/Korea,6,3,4,2,3,2,4,4,7,2,The opening drags before I get to actually play.,pacing
+R0058,Collector,PC,SE Asia,6,2,1,2,5,3,4,5,7,2,"Not sure yet, still trying it out.",other_vague
+R0059,Combat-optimizer,Mobile,SE Asia,8,2,3,5,3,4,3,3,10,4,Voice acting and dialogue pulled me in.,story_characters
+R0060,Collector,Mobile,SE Asia,1,2,3,3,5,3,4,2,6,3,Pretty good overall.,other_vague
+R0061,Explorer,Mobile,Japan/Korea,2,4,3,2,3,3,2,1,6,4,Loading times between areas are too long.,performance_technical
+R0062,Collector,Mobile,Europe,4,3,2,2,4,3,2,3,5,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0063,Collector,PC,SE Asia,1,2,2,3,4,3,3,5,7,2,Felt like I was watching more than playing for the first evening.,pacing
+R0064,Collector,PC,Japan/Korea,6,2,3,3,4,4,4,5,5,2,Pretty good overall.,other_vague
+R0065,Collector,Mobile,North America,3,2,3,4,4,3,4,4,10,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0066,Explorer,Mobile,Europe,5,5,4,3,3,3,4,1,9,1,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0067,Collector,PC,SE Asia,7,2,2,4,4,5,4,3,8,3,It's fine I guess.,other_vague
+R0068,Explorer,Mobile,Japan/Korea,6,4,4,3,2,2,2,4,6,2,Felt like I was watching more than playing for the first evening.,pacing
+R0069,Story-seeker,Console,SE Asia,3,3,5,3,3,2,4,4,10,4,Progression felt slow in the first few days.,pacing
+R0070,Combat-optimizer,Mobile,SE Asia,4,3,3,5,3,3,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0071,Combat-optimizer,Mobile,SE Asia,2,3,2,5,3,2,3,3,8,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0072,Story-seeker,Mobile,Japan/Korea,5,2,4,1,3,3,3,4,6,3,I love the characters and want to know more about their backstories.,story_characters
+R0073,Collector,Mobile,North America,4,3,2,4,5,3,4,2,9,1,Starter bundles seem decent but the value wasn't clear.,monetization
+R0074,Story-seeker,PC,Europe,3,2,5,3,3,3,4,5,7,3,Felt like I was watching more than playing for the first evening.,pacing
+R0075,Combat-optimizer,Console,North America,8,4,2,4,2,3,5,5,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0076,Explorer,PC,North America,2,5,3,3,2,1,3,4,9,3,Pretty good overall.,other_vague
+R0077,Collector,Mobile,Europe,2,3,4,3,5,4,4,2,10,1,Honestly can't tell what's worth paying for.,monetization
+R0078,Story-seeker,PC,North America,3,4,4,2,3,3,4,3,9,3,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0079,Combat-optimizer,PC,SE Asia,5,2,2,5,3,3,3,5,7,4,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0080,Combat-optimizer,Mobile,SE Asia,8,3,2,5,1,2,4,3,10,4,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0081,Explorer,PC,North America,5,4,3,3,3,3,4,4,6,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0082,Collector,Mobile,Europe,3,4,3,3,4,2,2,3,6,4,Game crashed twice during the first session.,performance_technical
+R0083,Combat-optimizer,PC,North America,7,2,3,5,2,3,5,4,9,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0084,Combat-optimizer,Mobile,North America,1,2,2,5,2,2,3,2,6,2,I just wanted to get into the game already.,pacing
+R0085,Combat-optimizer,Mobile,SE Asia,4,2,2,4,1,2,4,3,10,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0086,Story-seeker,Console,Europe,5,4,4,3,3,2,2,4,7,3,The menus feel cramped on my phone screen.,ui_controls
+R0087,Story-seeker,Mobile,Europe,7,3,5,3,2,4,3,2,7,2,The story hook was strong and made me keep playing.,story_characters
+R0088,Story-seeker,Mobile,North America,5,3,4,2,3,3,4,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0089,Collector,Console,Europe,8,3,3,4,5,3,3,5,8,3,Honestly can't tell what's worth paying for.,monetization
+R0090,Collector,PC,Europe,7,1,3,3,5,2,4,3,8,1,Loading times between areas are too long.,performance_technical
+R0091,Collector,Mobile,North America,4,2,2,2,4,3,4,3,4,2,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0092,Story-seeker,PC,North America,8,2,5,2,3,3,3,5,6,3,Too many unskippable cutscenes at the start.,pacing
+R0093,Combat-optimizer,Mobile,North America,2,3,3,5,2,3,4,3,9,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0094,Collector,Console,Japan/Korea,6,3,2,3,5,3,3,5,7,3,It's fine I guess.,other_vague
+R0095,Collector,PC,Europe,7,3,4,3,4,3,5,2,10,2,The opening drags before I get to actually play.,pacing
+R0096,Collector,PC,Japan/Korea,6,4,4,4,4,4,4,4,9,3,It's fine I guess.,other_vague
+R0097,Combat-optimizer,Mobile,North America,5,1,2,4,2,3,2,2,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0098,Collector,Mobile,North America,8,3,3,3,4,4,3,4,8,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0099,Collector,Mobile,Europe,5,4,2,4,5,3,3,3,7,4,Voice acting and dialogue pulled me in.,story_characters
+R0100,Combat-optimizer,Mobile,North America,5,3,3,5,4,3,3,3,7,1,Early fights are too easy to feel rewarding.,combat_difficulty
+R0101,Story-seeker,Console,Europe,4,3,4,3,3,3,4,4,9,3,Download size was huge for what I got up front.,performance_technical
+R0102,Story-seeker,PC,Japan/Korea,6,3,5,2,4,3,4,5,8,1,I love the characters and want to know more about their backstories.,story_characters
+R0103,Explorer,Console,North America,5,3,3,4,3,1,3,3,10,4,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0104,Collector,Mobile,North America,2,3,3,2,5,2,3,3,6,3,Waiting forever between zones.,performance_technical
+R0105,Combat-optimizer,Mobile,Europe,3,3,2,4,3,4,1,3,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0106,Story-seeker,PC,Japan/Korea,5,2,3,3,2,4,2,4,6,3,Voice acting and dialogue pulled me in.,story_characters
+R0107,Explorer,PC,SE Asia,8,4,2,3,3,3,3,4,5,2,It's fine I guess.,other_vague
+R0108,Collector,Mobile,Europe,5,3,3,3,5,3,4,2,7,2,"Great writing, I teared up at the first chapter.",story_characters
+R0109,Combat-optimizer,Mobile,SE Asia,8,2,3,5,3,3,2,2,4,4,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0110,Explorer,Mobile,Europe,3,4,3,3,2,2,4,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0111,Combat-optimizer,PC,SE Asia,6,1,3,4,3,2,4,4,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0112,Combat-optimizer,Mobile,North America,2,3,3,5,2,3,3,3,8,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0113,Collector,Mobile,SE Asia,4,3,5,2,5,3,4,3,10,1,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0114,Collector,Console,SE Asia,8,2,2,3,5,3,4,4,6,3,Not sure what the pull rates really mean for me.,monetization
+R0115,Explorer,Mobile,SE Asia,8,5,2,3,3,3,4,4,8,2,Camera controls fought me during fights.,ui_controls
+R0116,Collector,Mobile,Japan/Korea,2,3,3,5,4,3,4,3,9,2,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0117,Collector,PC,North America,4,3,3,2,5,3,3,3,9,3,"Great writing, I teared up at the first chapter.",story_characters
+R0118,Collector,PC,SE Asia,6,3,3,4,4,2,3,4,7,5,Camera controls fought me during fights.,ui_controls
+R0119,Explorer,Mobile,Europe,1,4,3,3,1,3,4,3,7,1,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0120,Collector,Mobile,North America,4,3,2,3,5,2,5,4,10,1,Runs choppy on my device after a while.,performance_technical
+R0121,Combat-optimizer,Mobile,Europe,1,3,2,4,2,3,2,3,6,5,Felt nudged to open my wallet early.,monetization
+R0122,Combat-optimizer,PC,Japan/Korea,1,2,2,5,3,4,3,5,8,5,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0123,Combat-optimizer,Mobile,Europe,4,3,2,4,3,2,4,2,10,2,Runs choppy on my device after a while.,performance_technical
+R0124,Story-seeker,PC,North America,4,4,5,1,3,2,2,3,7,5,"Not sure yet, still trying it out.",other_vague
+R0125,Story-seeker,PC,SE Asia,6,3,5,1,3,3,4,4,7,2,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0126,Story-seeker,PC,SE Asia,4,3,4,2,1,3,2,2,7,4,Progression felt slow in the first few days.,pacing
+R0127,Combat-optimizer,Console,North America,4,3,3,5,3,2,3,4,9,5,"Not sure yet, still trying it out.",other_vague
+R0128,Collector,PC,SE Asia,4,3,3,2,5,4,5,3,9,2,The menus feel cramped on my phone screen.,ui_controls
+R0129,Collector,Mobile,North America,3,2,1,3,4,3,3,4,8,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0130,Explorer,Console,North America,5,4,3,2,4,3,5,3,10,3,Waiting forever between zones.,performance_technical
+R0131,Combat-optimizer,Mobile,North America,6,2,2,3,4,4,4,3,9,1,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0132,Combat-optimizer,Mobile,North America,7,2,3,5,2,2,2,3,5,3,Moving around felt clunky with my thumbs.,ui_controls
+R0133,Collector,Console,Japan/Korea,2,3,3,2,5,3,4,4,4,4,Starter bundles seem decent but the value wasn't clear.,monetization
+R0134,Story-seeker,PC,Europe,6,4,4,1,2,3,3,3,6,4,Too many unskippable cutscenes at the start.,pacing
+R0135,Explorer,Mobile,Japan/Korea,7,4,2,4,2,4,3,2,7,2,Moving around felt clunky with my thumbs.,ui_controls
+R0136,Explorer,Mobile,North America,1,4,2,2,4,2,4,2,10,2,Camera controls fought me during fights.,ui_controls
+R0137,Collector,Mobile,North America,2,2,3,3,4,4,4,3,8,3,Not sure what the pull rates really mean for me.,monetization
+R0138,Combat-optimizer,PC,Europe,7,1,3,5,3,3,3,3,8,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0139,Explorer,Mobile,SE Asia,5,5,3,3,3,2,3,5,7,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0140,Story-seeker,Mobile,Japan/Korea,3,4,5,2,4,3,3,5,8,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0141,Collector,Mobile,North America,4,3,2,3,5,2,4,3,10,2,Camera controls fought me during fights.,ui_controls
+R0142,Story-seeker,Mobile,North America,3,4,4,3,2,3,3,2,6,4,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0143,Story-seeker,PC,Japan/Korea,2,4,4,3,5,3,4,3,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0144,Story-seeker,Mobile,North America,8,3,4,3,3,3,2,3,6,3,I just wanted to get into the game already.,pacing
+R0145,Story-seeker,Console,Japan/Korea,1,2,5,3,2,3,4,3,9,3,The shop popups felt pushy in the first week.,monetization
+R0146,Collector,Mobile,Japan/Korea,4,3,3,4,5,3,2,3,7,3,I'm worried about spending too much chasing one character.,monetization
+R0147,Collector,Mobile,Europe,7,2,3,3,5,4,3,3,8,4,I love the characters and want to know more about their backstories.,story_characters
+R0148,Story-seeker,Mobile,SE Asia,8,3,5,3,4,2,5,3,10,1,Moving around felt clunky with my thumbs.,ui_controls
+R0149,Explorer,PC,SE Asia,3,5,4,3,2,4,3,5,7,3,I just wanted to get into the game already.,pacing
+R0150,Combat-optimizer,PC,SE Asia,4,2,2,5,3,3,3,3,9,4,Pretty good overall.,other_vague
+R0151,Explorer,Mobile,Europe,3,5,2,2,2,2,4,3,9,3,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0152,Story-seeker,Mobile,North America,8,3,3,2,2,3,4,4,7,2,The opening drags before I get to actually play.,pacing
+R0153,Explorer,PC,Europe,3,4,3,3,2,2,5,4,9,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0154,Story-seeker,Mobile,SE Asia,1,4,5,3,4,2,3,2,7,2,Loading times between areas are too long.,performance_technical
+R0155,Collector,Mobile,North America,8,3,3,3,5,3,5,2,8,2,The menus feel cramped on my phone screen.,ui_controls
+R0156,Explorer,Mobile,SE Asia,5,5,2,2,3,3,3,4,6,3,I just wanted to get into the game already.,pacing
+R0157,Story-seeker,Console,North America,4,2,5,3,4,3,4,4,10,3,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0158,Story-seeker,Mobile,Japan/Korea,3,3,5,2,3,3,5,3,6,3,Felt like I was watching more than playing for the first evening.,pacing
+R0159,Explorer,Mobile,North America,6,5,3,3,4,3,4,3,10,3,It's fine I guess.,other_vague
+R0160,Explorer,Mobile,SE Asia,8,4,3,2,1,2,3,4,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0161,Collector,PC,Europe,4,3,3,3,5,5,5,4,6,3,Pretty good overall.,other_vague
+R0162,Combat-optimizer,Mobile,North America,3,3,3,4,2,3,5,4,10,3,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0163,Story-seeker,Mobile,Europe,5,3,5,2,3,2,4,3,9,2,Too many unskippable cutscenes at the start.,pacing
+R0164,Explorer,PC,Europe,3,5,4,4,2,2,5,3,8,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0165,Explorer,PC,SE Asia,3,4,4,3,1,3,4,5,6,2,Game crashed twice during the first session.,performance_technical
+R0166,Collector,Mobile,North America,6,2,3,4,5,2,3,2,7,3,Loading times between areas are too long.,performance_technical
+R0167,Combat-optimizer,Mobile,Europe,8,3,3,4,2,2,3,2,10,2,Combat is fun but team building advice is missing.,combat_difficulty
+R0168,Combat-optimizer,PC,Europe,3,2,2,5,1,2,4,5,10,2,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0169,Explorer,PC,North America,8,3,4,2,3,2,3,4,9,3,"Not sure yet, still trying it out.",other_vague
+R0170,Story-seeker,PC,Japan/Korea,4,2,5,3,5,2,4,4,9,2,Character writing is the best part so far.,story_characters
+R0171,Combat-optimizer,PC,North America,1,3,2,3,2,2,3,3,7,4,Felt like I was watching more than playing for the first evening.,pacing
+R0172,Combat-optimizer,PC,SE Asia,5,2,2,5,3,2,4,3,10,2,Loading times between areas are too long.,performance_technical
+R0173,Story-seeker,Mobile,Europe,8,3,5,2,3,4,4,3,10,2,I love the characters and want to know more about their backstories.,story_characters
+R0174,Combat-optimizer,Mobile,North America,7,1,2,5,3,3,4,4,9,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0175,Explorer,PC,Europe,2,5,4,3,2,2,4,5,8,1,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0176,Explorer,Mobile,SE Asia,6,4,3,4,2,3,3,4,6,2,Progression felt slow in the first few days.,pacing
+R0177,Collector,Mobile,SE Asia,7,3,3,4,5,3,4,2,8,2,Waiting forever between zones.,performance_technical
+R0178,Explorer,PC,Japan/Korea,3,3,4,4,4,3,5,3,10,2,Felt like I was watching more than playing for the first evening.,pacing
+R0179,Explorer,PC,Europe,2,5,3,4,3,2,5,5,8,3,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0180,Combat-optimizer,PC,SE Asia,1,3,3,5,4,3,4,4,6,2,Looks nice.,other_vague
+R0181,Story-seeker,Mobile,North America,2,2,5,2,4,3,3,3,9,2,I love the characters and want to know more about their backstories.,story_characters
+R0182,Story-seeker,PC,SE Asia,1,3,3,2,3,3,3,5,8,3,The opening drags before I get to actually play.,pacing
+R0183,Combat-optimizer,Mobile,Japan/Korea,2,4,2,5,3,2,4,3,8,3,Combat is fun but team building advice is missing.,combat_difficulty
+R0184,Story-seeker,Mobile,SE Asia,7,2,4,3,3,4,3,2,9,2,Voice acting and dialogue pulled me in.,story_characters
+R0185,Explorer,Mobile,SE Asia,7,4,3,3,2,2,3,3,7,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0186,Story-seeker,PC,North America,3,3,5,2,3,4,5,4,10,1,Progression felt slow in the first few days.,pacing
+R0187,Explorer,Mobile,Japan/Korea,4,3,3,4,1,2,5,4,10,2,Game crashed twice during the first session.,performance_technical
+R0188,Explorer,PC,Japan/Korea,3,4,4,4,3,2,4,4,10,3,I just wanted to get into the game already.,pacing
+R0189,Combat-optimizer,PC,Europe,3,3,2,5,4,2,4,3,8,2,Felt like I was watching more than playing for the first evening.,pacing
+R0190,Collector,PC,Europe,5,2,2,2,5,3,4,5,10,2,Game crashed twice during the first session.,performance_technical
+R0191,Explorer,Mobile,Japan/Korea,2,3,4,4,3,2,4,3,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0192,Collector,PC,Europe,2,3,3,4,4,2,3,2,10,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0193,Collector,Mobile,SE Asia,4,3,3,3,4,5,2,5,5,4,The menus feel cramped on my phone screen.,ui_controls
+R0194,Combat-optimizer,PC,Japan/Korea,4,3,2,4,3,4,5,4,10,2,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0195,Explorer,Mobile,SE Asia,8,4,4,3,2,2,4,2,7,2,The opening drags before I get to actually play.,pacing
+R0196,Explorer,Mobile,North America,4,4,2,3,3,3,2,3,6,5,Download size was huge for what I got up front.,performance_technical
+R0197,Collector,Mobile,Japan/Korea,3,2,3,4,4,4,4,3,8,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0198,Combat-optimizer,Mobile,North America,3,2,2,4,4,4,3,2,10,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0199,Explorer,PC,North America,8,3,3,2,5,2,4,4,5,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0200,Explorer,Mobile,Europe,2,5,1,2,2,2,4,4,8,3,Moving around felt clunky with my thumbs.,ui_controls
+R0201,Collector,Console,North America,6,3,2,3,5,3,4,3,10,2,Loading times between areas are too long.,performance_technical
+R0202,Explorer,PC,SE Asia,6,4,3,3,3,2,5,4,6,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0203,Combat-optimizer,PC,SE Asia,8,4,2,5,2,3,4,4,9,1,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0204,Explorer,PC,North America,4,5,4,4,2,1,3,5,9,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0205,Collector,Mobile,North America,4,3,4,3,5,4,3,1,4,2,Moving around felt clunky with my thumbs.,ui_controls
+R0206,Explorer,Mobile,North America,2,5,2,3,3,2,3,5,7,4,Download size was huge for what I got up front.,performance_technical
+R0207,Collector,Mobile,Japan/Korea,4,3,3,2,5,3,3,3,5,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0208,Explorer,Mobile,Europe,6,5,3,4,3,4,5,4,9,3,Felt nudged to open my wallet early.,monetization
+R0209,Collector,Mobile,North America,2,3,2,2,5,3,3,3,9,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0210,Collector,Mobile,North America,2,1,2,4,5,3,4,2,7,3,Felt nudged to open my wallet early.,monetization
+R0211,Story-seeker,PC,SE Asia,1,3,5,3,3,3,4,3,8,3,The opening drags before I get to actually play.,pacing
+R0212,Explorer,PC,North America,5,5,4,4,3,2,3,3,7,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0213,Combat-optimizer,Mobile,North America,4,3,4,5,3,3,2,4,7,2,Combat is fun but team building advice is missing.,combat_difficulty
+R0214,Explorer,Mobile,North America,7,4,2,2,3,2,3,4,5,2,Everything is crammed together and hard to tap accurately.,ui_controls
+R0215,Combat-optimizer,Console,SE Asia,2,2,3,4,4,2,4,3,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0216,Explorer,Mobile,North America,8,5,4,3,2,2,4,4,10,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0217,Combat-optimizer,Console,SE Asia,3,3,3,5,3,3,3,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0218,Explorer,PC,North America,7,4,2,4,3,3,3,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0219,Collector,Mobile,SE Asia,3,3,4,3,5,3,3,5,7,2,The menus feel cramped on my phone screen.,ui_controls
+R0220,Collector,Console,North America,2,3,3,3,5,3,5,4,10,2,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0221,Collector,Mobile,North America,3,3,3,3,5,3,4,2,7,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0222,Explorer,PC,SE Asia,6,4,3,2,3,3,4,3,10,2,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0223,Explorer,PC,SE Asia,2,4,3,3,3,2,3,5,8,2,Early fights are too easy to feel rewarding.,combat_difficulty
+R0224,Story-seeker,Mobile,Japan/Korea,4,4,5,2,2,1,3,4,5,3,Moving around felt clunky with my thumbs.,ui_controls
+R0225,Collector,PC,North America,1,2,3,4,5,4,4,4,9,3,Honestly can't tell what's worth paying for.,monetization
+R0226,Combat-optimizer,Console,North America,6,3,3,5,3,2,3,5,6,3,Honestly can't tell what's worth paying for.,monetization
+R0227,Explorer,PC,SE Asia,7,5,4,2,3,1,5,4,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0228,Explorer,PC,SE Asia,7,5,2,2,2,4,3,5,5,4,Felt like I was watching more than playing for the first evening.,pacing
+R0229,Combat-optimizer,PC,North America,3,2,3,4,3,3,3,4,8,5,"Not sure yet, still trying it out.",other_vague
+R0230,Explorer,PC,Japan/Korea,5,5,3,3,3,2,4,4,10,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0231,Combat-optimizer,Mobile,SE Asia,4,3,3,3,3,3,4,3,7,2,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0232,Explorer,Mobile,SE Asia,1,4,3,3,2,3,4,5,10,1,Game crashed twice during the first session.,performance_technical
+R0233,Explorer,PC,Europe,8,5,2,3,3,3,3,3,6,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0234,Combat-optimizer,Mobile,SE Asia,6,3,2,5,2,3,3,2,5,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0235,Collector,Mobile,SE Asia,3,3,2,3,5,3,4,3,8,1,I just wanted to get into the game already.,pacing
+R0236,Collector,Mobile,SE Asia,4,2,2,3,5,3,4,4,7,4,Starter bundles seem decent but the value wasn't clear.,monetization
+R0237,Combat-optimizer,Mobile,SE Asia,2,4,3,5,1,2,3,3,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0238,Combat-optimizer,Mobile,Japan/Korea,5,3,2,5,3,3,2,4,6,4,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0239,Story-seeker,PC,Europe,6,3,4,4,4,3,4,4,10,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0240,Story-seeker,Mobile,North America,3,3,5,3,4,2,4,3,6,1,Voice acting and dialogue pulled me in.,story_characters
+R0241,Collector,PC,North America,1,4,1,4,5,2,3,4,4,3,I'm worried about spending too much chasing one character.,monetization
+R0242,Story-seeker,Mobile,SE Asia,2,3,5,3,4,3,4,3,6,2,Felt like I was watching more than playing for the first evening.,pacing
+R0243,Collector,Mobile,SE Asia,4,3,4,4,4,4,2,3,9,4,Progression felt slow in the first few days.,pacing
+R0244,Story-seeker,Mobile,North America,3,3,4,2,4,3,4,4,7,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0245,Explorer,PC,SE Asia,4,5,3,2,2,2,4,4,6,3,The opening drags before I get to actually play.,pacing
+R0246,Story-seeker,PC,North America,2,2,5,3,3,3,5,3,10,1,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0247,Collector,PC,North America,4,2,3,3,4,3,4,3,8,4,It's fine I guess.,other_vague
+R0248,Explorer,Mobile,Europe,6,4,3,3,3,3,3,2,8,3,Camera controls fought me during fights.,ui_controls
+R0249,Story-seeker,PC,North America,1,4,5,2,3,4,4,4,10,4,The opening drags before I get to actually play.,pacing
+R0250,Explorer,Mobile,North America,3,5,3,2,1,3,5,3,10,1,Too many systems explained at once in the first hour.,tutorial_clarity
+R0251,Combat-optimizer,PC,SE Asia,5,3,2,4,3,2,4,3,9,2,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0252,Collector,PC,SE Asia,7,3,4,3,4,4,3,4,7,2,Combat is fun but team building advice is missing.,combat_difficulty
+R0253,Collector,Console,Japan/Korea,4,3,2,2,5,3,5,3,10,2,The shop popups felt pushy in the first week.,monetization
+R0254,Combat-optimizer,Mobile,SE Asia,2,3,3,5,3,3,3,3,7,3,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0255,Combat-optimizer,Mobile,Japan/Korea,4,2,1,5,3,3,5,2,10,1,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0256,Combat-optimizer,PC,Europe,4,3,2,4,3,2,4,3,5,1,Game crashed twice during the first session.,performance_technical
+R0257,Collector,Mobile,SE Asia,1,2,3,2,4,3,4,3,8,3,Felt nudged to open my wallet early.,monetization
+R0258,Combat-optimizer,Mobile,North America,1,3,2,5,2,2,3,3,8,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0259,Combat-optimizer,PC,SE Asia,6,3,3,5,3,2,4,3,8,4,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0260,Explorer,Mobile,Europe,3,3,2,2,3,4,3,4,7,3,Felt like I was watching more than playing for the first evening.,pacing
+R0261,Combat-optimizer,Mobile,Europe,5,2,2,4,3,2,4,3,10,3,Waiting forever between zones.,performance_technical
+R0262,Combat-optimizer,Console,North America,3,2,1,5,3,4,4,2,9,1,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0263,Explorer,Mobile,Europe,3,5,2,3,3,4,3,4,5,3,"Not sure yet, still trying it out.",other_vague
+R0264,Collector,Console,SE Asia,6,3,3,2,4,3,4,4,9,3,Felt nudged to open my wallet early.,monetization
+R0265,Combat-optimizer,PC,Europe,1,2,3,4,3,3,5,3,9,2,Early fights are too easy to feel rewarding.,combat_difficulty
+R0266,Story-seeker,Console,North America,3,3,5,2,2,4,4,4,8,2,The story hook was strong and made me keep playing.,story_characters
+R0267,Combat-optimizer,PC,Europe,7,3,3,5,3,1,3,4,6,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0268,Collector,Console,Japan/Korea,7,1,2,3,4,3,5,2,8,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0269,Story-seeker,Mobile,Europe,6,3,5,2,2,2,2,4,4,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0270,Explorer,Mobile,Europe,1,5,2,3,2,2,2,1,5,4,Too many unskippable cutscenes at the start.,pacing
+R0271,Collector,Mobile,North America,7,2,3,3,5,2,2,2,5,2,The menus feel cramped on my phone screen.,ui_controls
+R0272,Story-seeker,Mobile,North America,2,2,3,2,3,2,3,2,8,3,Camera controls fought me during fights.,ui_controls
+R0273,Combat-optimizer,Console,SE Asia,6,2,2,4,4,3,5,4,10,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0274,Story-seeker,Mobile,SE Asia,6,2,5,3,3,4,3,5,7,3,I just wanted to get into the game already.,pacing
+R0275,Combat-optimizer,PC,North America,3,2,3,4,2,4,3,3,6,2,Too many systems explained at once in the first hour.,tutorial_clarity
+R0276,Combat-optimizer,Mobile,Europe,4,2,3,5,4,3,4,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0277,Explorer,PC,Japan/Korea,3,4,2,3,3,2,3,4,6,4,Loading times between areas are too long.,performance_technical
+R0278,Collector,PC,Japan/Korea,4,2,3,4,5,5,4,3,10,3,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0279,Combat-optimizer,PC,Europe,3,4,3,5,4,4,4,2,6,2,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0280,Collector,PC,Europe,5,3,3,3,4,3,4,5,8,2,Game crashed twice during the first session.,performance_technical
+R0281,Story-seeker,Mobile,Europe,7,3,5,1,2,2,4,4,8,3,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0282,Story-seeker,Mobile,Europe,2,4,5,3,3,3,4,4,7,3,Moving around felt clunky with my thumbs.,ui_controls
+R0283,Explorer,Console,North America,6,4,3,4,2,2,3,5,9,3,Looks nice.,other_vague
+R0284,Combat-optimizer,Mobile,North America,2,3,2,3,3,4,2,3,3,4,Runs choppy on my device after a while.,performance_technical
+R0285,Story-seeker,PC,North America,1,3,5,2,4,2,5,4,10,3,The story hook was strong and made me keep playing.,story_characters
+R0286,Explorer,Mobile,SE Asia,3,4,3,4,3,2,2,4,7,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0287,Explorer,Console,North America,4,4,4,2,3,2,4,3,9,2,"Not sure yet, still trying it out.",other_vague
+R0288,Story-seeker,PC,North America,4,3,4,3,2,3,4,5,9,2,Camera controls fought me during fights.,ui_controls
+R0289,Explorer,Console,North America,5,5,4,4,3,1,4,4,7,2,Voice acting and dialogue pulled me in.,story_characters
+R0290,Story-seeker,Mobile,North America,5,4,5,2,2,2,2,3,8,4,The opening drags before I get to actually play.,pacing
+R0291,Explorer,PC,North America,3,5,3,3,2,4,3,5,6,3,I just wanted to get into the game already.,pacing
+R0292,Combat-optimizer,Mobile,North America,2,3,2,3,3,4,4,4,8,3,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0293,Explorer,Mobile,SE Asia,8,4,4,4,3,4,5,2,8,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0294,Collector,PC,North America,3,3,4,3,4,4,4,4,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0295,Combat-optimizer,PC,SE Asia,5,2,2,4,3,3,5,3,9,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0296,Collector,PC,Japan/Korea,8,3,2,4,5,3,3,5,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0297,Explorer,PC,North America,6,5,3,2,2,3,5,4,9,1,Progression felt slow in the first few days.,pacing
+R0298,Collector,Mobile,SE Asia,3,3,2,3,5,3,3,2,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0299,Combat-optimizer,PC,Japan/Korea,4,2,4,4,3,4,4,4,10,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0300,Explorer,Mobile,North America,5,5,3,3,3,2,5,3,10,1,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0301,Explorer,PC,SE Asia,4,5,3,3,1,4,4,3,9,2,It's fine I guess.,other_vague
+R0302,Collector,Mobile,SE Asia,5,1,4,3,4,3,4,4,8,2,Camera controls fought me during fights.,ui_controls
+R0303,Explorer,Mobile,North America,5,4,4,3,2,4,3,1,9,4,I just wanted to get into the game already.,pacing
+R0304,Explorer,Console,Europe,8,3,3,2,4,3,3,3,10,3,Loading times between areas are too long.,performance_technical
+R0305,Explorer,Mobile,North America,1,5,3,3,3,1,2,2,4,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0306,Combat-optimizer,PC,North America,7,2,2,4,3,4,4,4,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0307,Story-seeker,PC,Japan/Korea,4,2,4,2,4,3,5,3,8,1,Character writing is the best part so far.,story_characters
+R0308,Combat-optimizer,PC,Japan/Korea,6,2,2,4,3,2,5,4,9,3,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0309,Story-seeker,Mobile,SE Asia,2,3,3,2,2,3,5,3,8,2,Everything is crammed together and hard to tap accurately.,ui_controls
+R0310,Combat-optimizer,PC,SE Asia,2,4,2,4,3,3,3,4,8,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0311,Story-seeker,Mobile,SE Asia,6,2,5,2,4,3,3,4,8,3,Character writing is the best part so far.,story_characters
+R0312,Combat-optimizer,Mobile,Japan/Korea,7,3,2,5,2,3,2,2,7,2,Pretty good overall.,other_vague
+R0313,Combat-optimizer,Console,Japan/Korea,4,2,1,5,2,4,3,3,8,3,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0314,Story-seeker,Console,North America,6,2,5,3,3,2,5,3,10,2,Too many unskippable cutscenes at the start.,pacing
+R0315,Story-seeker,PC,North America,8,2,4,3,2,4,3,4,8,2,Felt like I was watching more than playing for the first evening.,pacing
+R0316,Collector,PC,North America,6,3,4,3,3,3,4,5,9,2,Runs choppy on my device after a while.,performance_technical
+R0317,Explorer,Mobile,SE Asia,8,4,3,4,4,3,4,3,9,2,The menus feel cramped on my phone screen.,ui_controls
+R0318,Explorer,Console,North America,1,5,3,3,3,4,4,5,9,2,Felt like I was watching more than playing for the first evening.,pacing
+R0319,Combat-optimizer,PC,SE Asia,4,3,2,5,3,4,5,2,9,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0320,Story-seeker,Mobile,North America,4,3,5,3,3,3,4,3,9,2,Too many unskippable cutscenes at the start.,pacing
+R0321,Explorer,Mobile,Japan/Korea,1,4,3,3,4,2,1,2,9,5,The menus feel cramped on my phone screen.,ui_controls
+R0322,Combat-optimizer,Mobile,Europe,5,3,4,5,3,4,2,2,4,4,Too many unskippable cutscenes at the start.,pacing
+R0323,Collector,PC,Europe,4,2,2,4,4,4,4,3,9,2,Download size was huge for what I got up front.,performance_technical
+R0324,Explorer,Mobile,North America,4,5,3,3,3,2,2,3,7,3,Pretty good overall.,other_vague
+R0325,Combat-optimizer,Mobile,North America,7,3,4,4,1,3,4,3,10,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0326,Combat-optimizer,PC,Europe,6,2,2,4,3,2,5,4,10,1,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0327,Collector,PC,SE Asia,4,3,3,4,5,4,5,4,10,2,Moving around felt clunky with my thumbs.,ui_controls
+R0328,Story-seeker,PC,North America,6,3,4,3,2,2,4,4,4,2,I'm worried about spending too much chasing one character.,monetization
+R0329,Story-seeker,PC,North America,6,3,5,2,2,3,5,2,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0330,Collector,Console,North America,8,3,3,3,5,3,5,3,8,1,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0331,Combat-optimizer,PC,North America,5,3,1,5,3,3,4,5,9,4,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0332,Story-seeker,Console,North America,8,2,5,1,4,3,5,4,10,1,Felt like I was watching more than playing for the first evening.,pacing
+R0333,Story-seeker,PC,SE Asia,8,3,4,3,2,3,4,5,9,1,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0334,Story-seeker,Console,Europe,8,3,5,2,3,3,4,4,8,3,The opening drags before I get to actually play.,pacing
+R0335,Explorer,PC,North America,4,5,3,2,3,2,4,2,10,2,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0336,Collector,PC,SE Asia,7,2,2,4,4,4,5,2,7,1,"Not sure yet, still trying it out.",other_vague
+R0337,Explorer,Mobile,North America,1,3,2,1,2,3,2,2,6,4,The menus feel cramped on my phone screen.,ui_controls
+R0338,Combat-optimizer,Mobile,Europe,5,3,2,4,4,2,3,3,7,2,Moving around felt clunky with my thumbs.,ui_controls
+R0339,Story-seeker,Mobile,Japan/Korea,3,2,5,2,3,4,2,2,5,3,Character writing is the best part so far.,story_characters
+R0340,Combat-optimizer,Mobile,SE Asia,6,2,2,5,3,3,5,3,10,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0341,Explorer,Console,SE Asia,5,4,3,3,3,3,4,4,10,4,Progression felt slow in the first few days.,pacing
+R0342,Combat-optimizer,PC,North America,3,2,2,4,3,3,2,4,7,5,Too many systems explained at once in the first hour.,tutorial_clarity
+R0343,Story-seeker,Mobile,Japan/Korea,7,3,4,1,4,3,4,3,10,3,Felt like I was watching more than playing for the first evening.,pacing
+R0344,Story-seeker,Mobile,Japan/Korea,3,2,5,2,3,2,5,5,10,2,Too many unskippable cutscenes at the start.,pacing
+R0345,Story-seeker,Mobile,SE Asia,7,3,3,3,4,3,3,4,8,3,"Great writing, I teared up at the first chapter.",story_characters
+R0346,Story-seeker,Mobile,Japan/Korea,1,2,4,3,3,2,3,4,8,4,The story hook was strong and made me keep playing.,story_characters
+R0347,Explorer,PC,SE Asia,3,3,4,2,3,3,2,4,5,3,It's fine I guess.,other_vague
+R0348,Combat-optimizer,Mobile,Europe,7,2,3,5,2,3,3,2,5,4,"Not sure yet, still trying it out.",other_vague
+R0349,Explorer,Mobile,SE Asia,6,4,2,4,3,2,4,3,10,2,The shop popups felt pushy in the first week.,monetization
+R0350,Story-seeker,Mobile,North America,3,3,4,3,1,3,4,2,10,2,It's fine I guess.,other_vague
+R0351,Explorer,Mobile,North America,6,4,3,2,1,3,3,4,8,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0352,Explorer,PC,North America,1,4,3,3,3,2,4,4,9,1,Download size was huge for what I got up front.,performance_technical
+R0353,Combat-optimizer,Mobile,SE Asia,2,3,2,5,4,3,3,4,6,2,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0354,Explorer,Console,Japan/Korea,3,5,4,2,2,1,3,4,8,3,The menus feel cramped on my phone screen.,ui_controls
+R0355,Explorer,Mobile,North America,3,4,2,2,4,3,4,3,8,3,Felt like I was watching more than playing for the first evening.,pacing
+R0356,Combat-optimizer,Mobile,North America,8,3,4,5,4,3,2,3,6,3,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0357,Story-seeker,PC,Europe,7,3,5,2,3,3,4,4,7,3,Not sure what the pull rates really mean for me.,monetization
+R0358,Story-seeker,Console,Japan/Korea,5,3,5,1,3,4,5,4,10,3,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0359,Explorer,Mobile,North America,2,4,3,2,1,2,3,3,4,2,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0360,Combat-optimizer,Mobile,Europe,1,3,2,4,4,3,3,2,7,3,"Not sure yet, still trying it out.",other_vague
+R0361,Explorer,Mobile,North America,1,5,3,3,3,2,4,5,10,3,Camera controls fought me during fights.,ui_controls
+R0362,Explorer,PC,SE Asia,3,5,3,2,2,1,4,3,9,3,Waiting forever between zones.,performance_technical
+R0363,Collector,Mobile,North America,6,3,2,2,5,4,5,4,10,2,I'm worried about spending too much chasing one character.,monetization
+R0364,Combat-optimizer,PC,SE Asia,1,2,3,3,3,4,4,3,8,3,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0365,Combat-optimizer,PC,SE Asia,3,3,3,5,5,4,5,5,10,3,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0366,Combat-optimizer,Mobile,Japan/Korea,2,2,1,5,3,4,3,2,4,4,The story hook was strong and made me keep playing.,story_characters
+R0367,Story-seeker,Mobile,Europe,4,3,5,2,2,3,2,4,5,5,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0368,Story-seeker,Mobile,Europe,8,2,5,4,3,2,5,3,9,3,I love the characters and want to know more about their backstories.,story_characters
+R0369,Collector,Mobile,SE Asia,3,3,4,4,5,3,2,2,7,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0370,Collector,PC,Europe,1,4,1,3,5,2,5,5,8,3,Runs choppy on my device after a while.,performance_technical
+R0371,Explorer,Mobile,SE Asia,3,5,3,4,3,2,4,3,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0372,Explorer,Mobile,Europe,6,4,4,3,3,2,3,3,9,1,Looks nice.,other_vague
+R0373,Collector,Mobile,North America,4,2,3,4,4,3,3,5,9,3,Camera controls fought me during fights.,ui_controls
+R0374,Story-seeker,PC,North America,6,4,5,2,3,3,4,5,10,1,Too many unskippable cutscenes at the start.,pacing
+R0375,Explorer,Mobile,Japan/Korea,8,4,4,2,1,2,4,2,10,2,Felt like I was watching more than playing for the first evening.,pacing
+R0376,Combat-optimizer,PC,Europe,4,3,3,3,3,2,3,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0377,Story-seeker,PC,North America,5,3,4,3,2,2,3,4,9,5,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0378,Explorer,PC,North America,7,4,4,2,2,2,4,3,10,3,It's fine I guess.,other_vague
+R0379,Combat-optimizer,PC,SE Asia,4,1,2,5,3,3,3,4,4,4,Combat is fun but team building advice is missing.,combat_difficulty
+R0380,Combat-optimizer,Mobile,Europe,5,3,2,4,3,2,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0381,Explorer,Mobile,SE Asia,4,4,2,3,3,2,5,4,10,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0382,Story-seeker,PC,North America,6,3,3,2,2,3,5,3,9,1,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0383,Combat-optimizer,PC,SE Asia,1,3,2,4,2,3,2,3,6,3,Not sure what the pull rates really mean for me.,monetization
+R0384,Story-seeker,PC,North America,7,4,4,3,3,2,4,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0385,Combat-optimizer,PC,Europe,6,3,3,5,2,2,4,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0386,Story-seeker,Mobile,North America,6,4,5,3,2,3,3,4,8,4,"Great writing, I teared up at the first chapter.",story_characters
+R0387,Combat-optimizer,PC,North America,7,3,4,5,2,2,4,4,10,2,Runs choppy on my device after a while.,performance_technical
+R0388,Explorer,Mobile,North America,5,5,3,3,2,2,5,2,9,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0389,Collector,Mobile,North America,5,2,3,3,5,3,3,4,7,5,Starter bundles seem decent but the value wasn't clear.,monetization
+R0390,Collector,PC,North America,1,3,2,3,5,3,3,5,9,3,"Great writing, I teared up at the first chapter.",story_characters
+R0391,Combat-optimizer,Mobile,North America,6,3,3,5,3,3,3,1,8,5,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0392,Combat-optimizer,Mobile,SE Asia,6,3,2,3,3,4,1,4,8,5,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0393,Explorer,PC,SE Asia,3,3,3,3,2,3,2,4,6,4,It's fine I guess.,other_vague
+R0394,Combat-optimizer,PC,SE Asia,8,2,3,5,3,3,3,4,7,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0395,Combat-optimizer,Mobile,Europe,5,1,3,5,4,3,2,1,9,5,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0396,Explorer,PC,Europe,2,4,3,4,3,4,2,4,8,4,I just wanted to get into the game already.,pacing
+R0397,Story-seeker,Mobile,North America,8,3,5,3,3,2,5,2,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0398,Combat-optimizer,PC,SE Asia,8,3,3,5,5,3,5,2,6,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0399,Combat-optimizer,PC,North America,1,2,1,5,3,2,4,4,9,3,"Not sure yet, still trying it out.",other_vague
+R0400,Story-seeker,Console,Europe,3,2,5,3,3,3,3,4,8,1,The shop popups felt pushy in the first week.,monetization
+R0401,Story-seeker,Mobile,Japan/Korea,5,3,5,2,3,2,5,4,9,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0402,Explorer,Mobile,Europe,6,5,4,2,2,1,5,4,8,1,Honestly can't tell what's worth paying for.,monetization
+R0403,Collector,PC,North America,5,2,4,2,5,5,3,3,8,4,The menus feel cramped on my phone screen.,ui_controls
+R0404,Collector,PC,North America,2,2,3,3,4,5,5,3,10,2,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0405,Explorer,Mobile,SE Asia,2,4,2,3,2,1,3,3,6,3,Moving around felt clunky with my thumbs.,ui_controls
+R0406,Story-seeker,Mobile,SE Asia,8,2,5,2,3,2,4,5,10,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0407,Story-seeker,Console,Europe,1,4,5,3,2,2,5,5,10,3,I love the characters and want to know more about their backstories.,story_characters
+R0408,Explorer,PC,SE Asia,1,4,3,2,1,2,4,5,9,3,Camera controls fought me during fights.,ui_controls
+R0409,Explorer,Console,North America,6,4,3,4,3,3,5,5,10,4,Looks nice.,other_vague
+R0410,Explorer,Console,North America,6,5,4,4,3,2,4,4,8,2,It's fine I guess.,other_vague
+R0411,Story-seeker,Mobile,Europe,1,3,5,4,3,3,5,4,10,2,Voice acting and dialogue pulled me in.,story_characters
+R0412,Collector,PC,Europe,7,3,3,3,4,4,3,4,9,4,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0413,Explorer,PC,North America,2,4,3,3,1,2,4,2,6,3,I just wanted to get into the game already.,pacing
+R0414,Explorer,PC,Japan/Korea,6,3,4,2,3,5,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0415,Explorer,Mobile,Europe,8,3,4,3,2,4,3,3,7,5,Too many unskippable cutscenes at the start.,pacing
+R0416,Story-seeker,PC,North America,8,3,5,2,3,2,5,4,10,1,I just wanted to get into the game already.,pacing
+R0417,Combat-optimizer,Mobile,North America,2,2,3,4,2,4,2,3,9,4,Early fights are too easy to feel rewarding.,combat_difficulty
+R0418,Combat-optimizer,Mobile,North America,7,3,3,3,3,2,2,4,7,4,Pretty good overall.,other_vague
+R0419,Combat-optimizer,Mobile,North America,1,2,3,4,3,2,2,3,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0420,Combat-optimizer,PC,SE Asia,6,4,3,5,3,3,4,5,8,1,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0421,Collector,PC,North America,8,3,3,3,5,3,5,4,10,2,Not sure what the pull rates really mean for me.,monetization
+R0422,Story-seeker,Mobile,North America,6,4,4,2,3,3,4,2,7,2,Too many unskippable cutscenes at the start.,pacing
+R0423,Explorer,Mobile,Japan/Korea,8,5,1,4,2,4,4,2,7,1,The opening drags before I get to actually play.,pacing
+R0424,Collector,Mobile,North America,3,2,3,2,4,3,3,4,7,3,Camera controls fought me during fights.,ui_controls
+R0425,Story-seeker,Mobile,Japan/Korea,4,3,5,2,5,4,4,3,9,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0426,Explorer,Mobile,SE Asia,6,4,4,4,3,2,4,4,8,2,Moving around felt clunky with my thumbs.,ui_controls
+R0427,Collector,PC,Japan/Korea,7,3,3,2,3,3,5,4,10,2,Starter bundles seem decent but the value wasn't clear.,monetization
+R0428,Explorer,PC,SE Asia,1,3,4,2,2,2,2,3,5,5,The menus feel cramped on my phone screen.,ui_controls
+R0429,Combat-optimizer,Mobile,Europe,6,3,2,5,3,3,4,1,8,2,Combat is fun but team building advice is missing.,combat_difficulty
+R0430,Explorer,Mobile,Europe,5,5,2,3,1,2,3,4,5,3,Pretty good overall.,other_vague
+R0431,Explorer,PC,Europe,7,4,4,2,2,2,3,4,10,2,Waiting forever between zones.,performance_technical
+R0432,Story-seeker,PC,SE Asia,4,3,3,3,2,3,3,5,9,3,Progression felt slow in the first few days.,pacing
+R0433,Explorer,PC,SE Asia,5,4,3,3,2,3,4,4,8,3,Moving around felt clunky with my thumbs.,ui_controls
+R0434,Explorer,PC,North America,1,5,4,3,4,2,3,3,9,3,The story hook was strong and made me keep playing.,story_characters
+R0435,Explorer,Mobile,SE Asia,5,5,4,2,2,4,4,3,9,3,The menus feel cramped on my phone screen.,ui_controls
+R0436,Combat-optimizer,Mobile,North America,2,2,2,5,3,3,4,3,8,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0437,Combat-optimizer,Mobile,Japan/Korea,6,3,2,5,4,4,4,2,9,1,Combat is fun but team building advice is missing.,combat_difficulty
+R0438,Combat-optimizer,PC,Europe,1,2,2,5,3,3,4,4,8,4,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0439,Explorer,PC,Japan/Korea,6,4,4,4,1,2,5,4,10,4,Too many unskippable cutscenes at the start.,pacing
+R0440,Combat-optimizer,Mobile,SE Asia,4,2,2,5,2,3,5,3,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0441,Explorer,Mobile,Europe,5,4,2,2,1,3,3,2,8,2,Combat is fun but team building advice is missing.,combat_difficulty
+R0442,Combat-optimizer,PC,SE Asia,7,2,3,5,3,2,3,4,8,4,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0443,Story-seeker,Console,SE Asia,7,4,4,2,2,2,5,5,10,2,The cast is lovable and I'm hooked on where it's going.,story_characters
+R0444,Combat-optimizer,PC,North America,1,3,1,5,3,3,3,4,10,4,Loading times between areas are too long.,performance_technical
+R0445,Explorer,Mobile,Europe,4,5,3,2,3,2,2,2,7,5,Early fights are too easy to feel rewarding.,combat_difficulty
+R0446,Combat-optimizer,Mobile,SE Asia,2,2,3,4,3,2,3,2,7,2,Early fights are too easy to feel rewarding.,combat_difficulty
+R0447,Explorer,PC,North America,6,5,3,3,3,1,5,3,10,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0448,Story-seeker,Mobile,Japan/Korea,1,3,5,3,3,3,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls
+R0449,Collector,PC,North America,2,3,2,4,5,3,3,4,8,3,Runs choppy on my device after a while.,performance_technical
+R0450,Explorer,PC,North America,4,5,3,3,3,2,5,4,10,2,Honestly can't tell what's worth paying for.,monetization
+R0451,Explorer,Console,North America,6,4,3,1,2,2,5,4,9,2,Too many unskippable cutscenes at the start.,pacing
+R0452,Combat-optimizer,Mobile,SE Asia,8,2,3,4,2,3,4,3,10,4,Felt nudged to open my wallet early.,monetization
+R0453,Story-seeker,Console,North America,1,3,5,2,3,2,4,4,5,1,The opening drags before I get to actually play.,pacing
+R0454,Story-seeker,Mobile,Japan/Korea,8,3,5,3,3,3,4,4,10,1,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0455,Explorer,Mobile,Europe,5,5,2,4,2,2,4,4,10,2,Loading times between areas are too long.,performance_technical
+R0456,Collector,Mobile,Europe,1,1,2,3,4,3,4,3,8,2,Honestly can't tell what's worth paying for.,monetization
+R0457,Collector,Mobile,Europe,2,2,4,3,5,2,4,5,7,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0458,Explorer,Mobile,SE Asia,5,3,3,1,2,3,4,4,7,3,Camera controls fought me during fights.,ui_controls
+R0459,Explorer,PC,Europe,4,5,3,2,2,2,4,4,9,3,Looks nice.,other_vague
+R0460,Story-seeker,Mobile,Europe,5,3,5,2,1,2,4,3,8,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0461,Collector,PC,North America,1,4,3,3,5,4,4,3,8,1,The story hook was strong and made me keep playing.,story_characters
+R0462,Collector,Mobile,North America,1,3,3,4,5,4,3,3,6,3,The menus feel cramped on my phone screen.,ui_controls
+R0463,Collector,PC,North America,6,2,2,2,5,4,2,5,10,1,Progression felt slow in the first few days.,pacing
+R0464,Collector,Console,SE Asia,5,3,3,4,5,3,2,5,5,4,Voice acting and dialogue pulled me in.,story_characters
+R0465,Explorer,Mobile,North America,7,5,3,2,2,2,2,5,9,3,Moving around felt clunky with my thumbs.,ui_controls
+R0466,Story-seeker,PC,SE Asia,4,3,4,2,2,2,3,5,6,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0467,Story-seeker,PC,Japan/Korea,6,4,5,3,3,3,4,4,5,3,Voice acting and dialogue pulled me in.,story_characters
+R0468,Story-seeker,Mobile,SE Asia,5,3,4,3,1,3,4,3,8,1,Voice acting and dialogue pulled me in.,story_characters
+R0469,Combat-optimizer,PC,SE Asia,1,3,2,4,2,4,4,4,9,2,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0470,Combat-optimizer,Mobile,Japan/Korea,1,2,3,4,2,3,2,5,9,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0471,Combat-optimizer,Mobile,Europe,3,2,2,5,3,4,3,3,5,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0472,Combat-optimizer,Mobile,Europe,2,4,3,5,2,4,3,2,6,4,The menus feel cramped on my phone screen.,ui_controls
+R0473,Combat-optimizer,Mobile,Japan/Korea,3,3,4,4,3,2,3,4,8,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0474,Collector,Mobile,North America,5,3,3,3,5,2,3,3,6,3,Honestly can't tell what's worth paying for.,monetization
+R0475,Combat-optimizer,PC,Europe,1,3,3,3,1,3,4,3,9,3,Combat is fun but team building advice is missing.,combat_difficulty
+R0476,Explorer,Mobile,North America,5,5,3,4,2,3,3,1,2,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0477,Story-seeker,Mobile,North America,4,4,5,1,3,3,4,3,6,4,Honestly can't tell what's worth paying for.,monetization
+R0478,Combat-optimizer,Mobile,Europe,4,2,3,4,4,3,2,4,5,3,I kept getting lost on what the game wanted from me.,tutorial_clarity
+R0479,Collector,Mobile,North America,4,3,3,3,4,3,4,2,8,1,Not sure what the pull rates really mean for me.,monetization
+R0480,Explorer,Mobile,Japan/Korea,7,5,2,2,2,2,3,4,6,3,Game crashed twice during the first session.,performance_technical
+R0481,Explorer,PC,SE Asia,1,4,3,4,1,2,3,5,5,3,Felt like I was watching more than playing for the first evening.,pacing
+R0482,Explorer,PC,North America,4,4,2,3,2,3,4,5,8,2,Honestly can't tell what's worth paying for.,monetization
+R0483,Collector,Mobile,Japan/Korea,5,3,2,2,4,3,4,4,10,4,Looks nice.,other_vague
+R0484,Story-seeker,Mobile,North America,3,3,5,2,3,2,3,4,10,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity
+R0485,Combat-optimizer,PC,Japan/Korea,7,3,3,5,2,3,4,5,6,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0486,Explorer,Mobile,SE Asia,6,4,2,3,2,3,4,3,8,3,Waiting forever between zones.,performance_technical
+R0487,Story-seeker,Mobile,Europe,4,3,5,1,2,2,2,2,6,4,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0488,Combat-optimizer,Console,North America,4,2,3,4,4,3,5,3,10,2,Looks nice.,other_vague
+R0489,Combat-optimizer,PC,SE Asia,8,3,2,5,3,4,3,4,6,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0490,Explorer,PC,North America,6,5,1,4,2,2,5,4,10,3,I just wanted to get into the game already.,pacing
+R0491,Explorer,Mobile,SE Asia,8,3,5,2,4,2,3,5,8,4,"Not sure yet, still trying it out.",other_vague
+R0492,Explorer,PC,Europe,5,5,4,3,3,3,3,4,9,4,It's fine I guess.,other_vague
+R0493,Collector,PC,Japan/Korea,6,3,3,3,4,4,5,3,10,3,Not sure what the pull rates really mean for me.,monetization
+R0494,Combat-optimizer,Mobile,North America,7,2,3,5,2,3,3,3,8,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0495,Story-seeker,PC,North America,5,3,4,2,3,2,4,2,9,3,Voice acting and dialogue pulled me in.,story_characters
+R0496,Story-seeker,Mobile,North America,1,2,4,2,3,3,5,3,9,5,Pretty good overall.,other_vague
+R0497,Story-seeker,Mobile,Japan/Korea,4,2,5,2,2,4,3,4,9,3,The opening drags before I get to actually play.,pacing
+R0498,Story-seeker,PC,North America,6,3,5,2,3,3,5,5,10,1,Voice acting and dialogue pulled me in.,story_characters
+R0499,Explorer,Mobile,Europe,7,4,3,2,4,3,3,3,8,3,Game crashed twice during the first session.,performance_technical
+R0500,Collector,Console,North America,1,2,3,2,4,3,3,5,6,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0501,Collector,Mobile,North America,2,3,3,3,5,3,3,3,7,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0502,Explorer,Console,SE Asia,8,3,2,3,3,2,4,4,8,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0503,Collector,Mobile,Europe,5,3,2,4,4,4,4,5,8,4,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0504,Explorer,Mobile,Europe,8,5,1,2,3,1,2,3,5,4,Too many systems explained at once in the first hour.,tutorial_clarity
+R0505,Explorer,PC,North America,6,4,4,2,3,3,4,3,9,4,I just wanted to get into the game already.,pacing
+R0506,Story-seeker,Mobile,SE Asia,5,3,4,3,2,2,5,3,9,3,The menus feel cramped on my phone screen.,ui_controls
+R0507,Explorer,Mobile,Europe,4,4,4,2,3,4,3,3,7,3,The story hook was strong and made me keep playing.,story_characters
+R0508,Combat-optimizer,Mobile,North America,2,3,2,4,3,3,2,3,5,5,Combat is fun but team building advice is missing.,combat_difficulty
+R0509,Explorer,PC,Japan/Korea,6,4,2,3,2,2,5,5,10,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0510,Combat-optimizer,Mobile,North America,5,3,2,5,3,4,2,3,5,3,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0511,Story-seeker,Mobile,Japan/Korea,5,3,3,3,3,3,2,3,7,3,Too many unskippable cutscenes at the start.,pacing
+R0512,Collector,Mobile,Japan/Korea,5,3,2,3,4,4,4,4,9,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0513,Collector,Mobile,Japan/Korea,8,3,2,2,3,2,3,3,9,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0514,Story-seeker,Mobile,North America,6,3,4,2,2,3,4,4,7,3,Camera controls fought me during fights.,ui_controls
+R0515,Combat-optimizer,PC,Japan/Korea,6,2,4,4,2,3,3,3,9,2,Pretty good overall.,other_vague
+R0516,Story-seeker,Mobile,Japan/Korea,4,2,4,2,3,2,2,4,6,4,Game crashed twice during the first session.,performance_technical
+R0517,Combat-optimizer,Mobile,Europe,3,4,3,4,1,4,2,3,7,3,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0518,Collector,PC,Europe,1,4,4,3,3,2,4,5,7,2,I just wanted to get into the game already.,pacing
+R0519,Explorer,Mobile,North America,2,4,4,2,3,3,4,3,9,2,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0520,Combat-optimizer,PC,Europe,5,2,3,3,3,4,3,4,8,4,Combat is fun but team building advice is missing.,combat_difficulty
+R0521,Explorer,Mobile,Japan/Korea,7,4,3,2,1,2,3,2,9,1,Everything is crammed together and hard to tap accurately.,ui_controls
+R0522,Story-seeker,PC,North America,2,3,4,1,2,2,4,4,10,2,The story hook was strong and made me keep playing.,story_characters
+R0523,Story-seeker,PC,Europe,3,3,4,1,3,3,4,4,9,4,Waiting forever between zones.,performance_technical
+R0524,Story-seeker,Mobile,North America,3,2,5,3,3,5,3,3,7,3,Moving around felt clunky with my thumbs.,ui_controls
+R0525,Collector,PC,Europe,5,3,3,3,5,4,4,4,10,2,I'm worried about spending too much chasing one character.,monetization
+R0526,Explorer,Mobile,Japan/Korea,5,4,2,3,2,1,4,1,9,2,It's fine I guess.,other_vague
+R0527,Explorer,PC,North America,2,4,3,4,3,3,5,3,10,1,Everything is crammed together and hard to tap accurately.,ui_controls
+R0528,Collector,Mobile,Europe,7,2,4,3,4,3,3,4,8,2,Starter bundles seem decent but the value wasn't clear.,monetization
+R0529,Explorer,Mobile,North America,8,5,3,2,4,2,3,2,6,4,Waiting forever between zones.,performance_technical
+R0530,Story-seeker,Mobile,Europe,5,4,4,2,3,2,3,3,9,1,"Great writing, I teared up at the first chapter.",story_characters
+R0531,Story-seeker,PC,North America,2,3,5,3,3,3,3,4,9,1,Progression felt slow in the first few days.,pacing
+R0532,Explorer,Mobile,Europe,6,3,1,2,3,2,3,3,8,2,Runs choppy on my device after a while.,performance_technical
+R0533,Collector,Mobile,SE Asia,1,2,4,3,4,4,4,3,8,1,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0534,Combat-optimizer,PC,North America,1,2,2,5,3,2,4,4,7,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0535,Story-seeker,PC,SE Asia,1,4,5,3,2,3,4,2,8,3,The story hook was strong and made me keep playing.,story_characters
+R0536,Combat-optimizer,Console,SE Asia,5,2,2,4,3,4,3,5,9,3,Progression felt slow in the first few days.,pacing
+R0537,Collector,Console,North America,7,3,3,2,4,4,3,4,7,2,Download size was huge for what I got up front.,performance_technical
+R0538,Collector,Mobile,Europe,7,2,4,3,5,4,4,1,8,3,Everything is crammed together and hard to tap accurately.,ui_controls
+R0539,Combat-optimizer,Mobile,North America,4,2,3,3,3,3,3,1,8,2,Download size was huge for what I got up front.,performance_technical
+R0540,Story-seeker,PC,SE Asia,4,3,5,1,3,3,5,4,8,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0541,Combat-optimizer,PC,Japan/Korea,4,3,3,4,3,3,4,3,8,2,Looks nice.,other_vague
+R0542,Combat-optimizer,Mobile,Japan/Korea,5,2,3,4,3,2,4,3,6,1,It's fine I guess.,other_vague
+R0543,Collector,PC,SE Asia,2,3,3,3,4,3,4,3,9,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity
+R0544,Explorer,Mobile,Japan/Korea,1,5,4,2,3,3,5,5,10,3,Pretty good overall.,other_vague
+R0545,Combat-optimizer,Mobile,Europe,8,3,3,4,3,1,4,4,9,1,"Winning felt effortless, no challenge at all.",combat_difficulty
+R0546,Explorer,PC,Japan/Korea,7,5,2,3,2,3,3,3,6,3,Game crashed twice during the first session.,performance_technical
+R0547,Collector,Mobile,North America,4,3,2,4,5,4,3,4,7,4,The menus feel cramped on my phone screen.,ui_controls
+R0548,Collector,Mobile,SE Asia,3,3,3,4,4,2,4,3,8,2,Everything is crammed together and hard to tap accurately.,ui_controls
+R0549,Explorer,PC,North America,7,4,4,3,4,2,3,4,8,2,Loading times between areas are too long.,performance_technical
+R0550,Combat-optimizer,PC,North America,6,3,2,4,2,2,4,5,8,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty
+R0551,Story-seeker,Mobile,Japan/Korea,1,3,3,2,2,1,4,3,10,2,I love the characters and want to know more about their backstories.,story_characters
+R0552,Collector,PC,North America,2,3,3,3,5,3,4,3,10,1,Waiting forever between zones.,performance_technical
+R0553,Explorer,PC,Japan/Korea,2,5,3,2,3,3,3,5,6,4,Too many unskippable cutscenes at the start.,pacing
+R0554,Story-seeker,PC,Japan/Korea,8,3,4,4,3,3,4,5,7,3,"Great writing, I teared up at the first chapter.",story_characters
+R0555,Explorer,Mobile,SE Asia,8,5,3,2,3,3,3,3,6,5,Loading times between areas are too long.,performance_technical
+R0556,Combat-optimizer,PC,North America,4,4,1,5,3,3,3,4,4,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0557,Story-seeker,Mobile,Japan/Korea,7,2,5,1,3,2,5,5,8,3,Character writing is the best part so far.,story_characters
+R0558,Collector,Mobile,SE Asia,2,2,3,4,5,3,4,3,10,1,It's fine I guess.,other_vague
+R0559,Collector,Mobile,Japan/Korea,2,4,2,3,5,2,2,4,8,4,Too many systems explained at once in the first hour.,tutorial_clarity
+R0560,Explorer,Mobile,SE Asia,5,4,3,2,3,3,4,2,10,3,Felt nudged to open my wallet early.,monetization
+R0561,Combat-optimizer,Mobile,North America,3,2,3,5,4,3,2,3,8,4,Combat is fun but team building advice is missing.,combat_difficulty
+R0562,Story-seeker,Mobile,Europe,4,4,4,2,3,3,5,5,10,2,Voice acting and dialogue pulled me in.,story_characters
+R0563,Combat-optimizer,Mobile,Europe,7,2,2,5,4,3,2,4,8,2,Looks nice.,other_vague
+R0564,Story-seeker,PC,North America,7,3,4,3,2,3,4,5,8,2,Not sure what the pull rates really mean for me.,monetization
+R0565,Explorer,PC,North America,6,5,4,3,2,2,4,4,7,3,Too many unskippable cutscenes at the start.,pacing
+R0566,Combat-optimizer,PC,SE Asia,6,3,3,5,4,2,4,4,9,2,Runs choppy on my device after a while.,performance_technical
+R0567,Explorer,Mobile,Japan/Korea,4,5,2,3,1,2,2,4,10,5,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0568,Explorer,PC,SE Asia,2,4,3,2,2,2,4,4,10,3,Too many systems explained at once in the first hour.,tutorial_clarity
+R0569,Story-seeker,PC,SE Asia,1,3,5,2,4,2,5,4,9,3,I love the characters and want to know more about their backstories.,story_characters
+R0570,Combat-optimizer,PC,Japan/Korea,8,2,2,5,3,2,3,3,7,2,I couldn't tell why I lost the first elite fight.,combat_difficulty
+R0571,Story-seeker,PC,North America,1,3,5,2,2,3,5,3,9,1,I just wanted to get into the game already.,pacing
+R0572,Combat-optimizer,Mobile,Japan/Korea,4,2,3,4,3,3,3,3,7,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0573,Combat-optimizer,Mobile,SE Asia,3,2,2,5,4,3,2,2,8,4,Everything is crammed together and hard to tap accurately.,ui_controls
+R0574,Explorer,PC,SE Asia,3,5,3,3,3,2,4,4,9,3,Voice acting and dialogue pulled me in.,story_characters
+R0575,Story-seeker,Mobile,SE Asia,4,2,4,3,3,3,3,3,7,4,My phone gets hot and the frame rate drops in cities.,performance_technical
+R0576,Combat-optimizer,Mobile,Japan/Korea,8,2,2,5,4,2,3,4,7,3,Pretty good overall.,other_vague
+R0577,Explorer,Mobile,Europe,5,4,3,2,3,2,4,2,9,2,"Great writing, I teared up at the first chapter.",story_characters
+R0578,Story-seeker,PC,Europe,6,4,4,2,3,3,5,4,7,3,Voice acting and dialogue pulled me in.,story_characters
+R0579,Combat-optimizer,PC,North America,7,2,2,5,2,4,5,5,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0580,Story-seeker,PC,SE Asia,3,4,5,2,2,2,4,3,6,3,Touch controls for climbing and gliding were fiddly.,ui_controls
+R0581,Combat-optimizer,Mobile,Europe,4,2,2,3,1,4,3,4,6,3,Early fights are too easy to feel rewarding.,combat_difficulty
+R0582,Collector,PC,North America,4,3,2,3,4,3,2,3,6,5,The story hook was strong and made me keep playing.,story_characters
+R0583,Explorer,PC,Europe,2,5,2,3,3,3,4,3,8,2,I just wanted to get into the game already.,pacing
+R0584,Story-seeker,Mobile,SE Asia,6,3,5,2,3,2,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls
+R0585,Combat-optimizer,PC,North America,6,3,3,4,2,3,5,4,10,2,Character writing is the best part so far.,story_characters
+R0586,Collector,Mobile,North America,6,3,3,3,5,4,3,3,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity
+R0587,Story-seeker,Mobile,Japan/Korea,7,3,4,3,4,3,4,2,10,4,Voice acting and dialogue pulled me in.,story_characters
+R0588,Story-seeker,PC,Europe,4,3,5,3,2,2,3,4,8,4,"Not sure yet, still trying it out.",other_vague
+R0589,Explorer,PC,North America,4,5,3,3,2,3,4,5,6,3,Loading times between areas are too long.,performance_technical
+R0590,Explorer,Mobile,SE Asia,5,5,4,3,3,2,4,5,9,3,The opening drags before I get to actually play.,pacing
+R0591,Explorer,Mobile,Europe,5,5,4,3,3,3,3,3,5,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls
+R0592,Explorer,PC,Europe,4,4,3,3,1,1,3,3,7,3,Progression felt slow in the first few days.,pacing
+R0593,Story-seeker,Mobile,SE Asia,7,3,5,2,3,3,4,3,9,4,The story hook was strong and made me keep playing.,story_characters
+R0594,Combat-optimizer,PC,SE Asia,3,2,2,5,4,2,5,4,10,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity
+R0595,Combat-optimizer,PC,Japan/Korea,1,2,2,5,3,3,4,2,7,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty
+R0596,Combat-optimizer,PC,North America,5,2,2,5,2,2,4,5,10,1,Combat is fun but team building advice is missing.,combat_difficulty
+R0597,Story-seeker,PC,Europe,4,2,5,3,3,2,3,4,7,3,The opening drags before I get to actually play.,pacing
+R0598,Explorer,Console,Japan/Korea,8,5,3,3,3,3,3,5,5,3,I wanted to explore but the story kept pulling me back on rails.,pacing
+R0599,Collector,PC,SE Asia,8,2,2,3,5,3,4,5,10,2,Looks nice.,other_vague
+R0600,Explorer,PC,SE Asia,8,5,3,2,2,3,5,3,10,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty

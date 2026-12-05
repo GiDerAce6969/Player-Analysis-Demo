@@ -1,0 +1,601 @@
+respondent_id,platform,region,weeks_played,motive_exploration,motive_story,motive_combat,motive_collection,motive_social,onboarding_satisfaction,tutorial_clarity,likelihood_to_recommend,churn_intent,open_feedback,true_theme,theme,theme_confidence,needs_human_review
+R0001,PC,SE Asia,5,2,3,5,2,2,3,4,9,3,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0002,PC,Europe,1,2,5,2,3,3,4,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0003,Mobile,North America,4,5,4,3,2,2,3,3,8,4,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0004,Mobile,North America,7,3,5,2,3,3,4,4,6,2,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0005,PC,Europe,1,5,2,3,1,2,5,3,9,3,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0006,PC,SE Asia,8,2,2,3,5,4,4,4,7,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0007,Mobile,Europe,2,3,2,5,3,3,3,1,5,2,Pretty good overall.,other_vague,other_vague,1.0,False
+R0008,Mobile,North America,4,2,3,4,4,2,4,1,9,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0009,Mobile,Europe,7,2,3,5,4,3,4,4,9,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0010,Mobile,SE Asia,1,3,2,3,4,2,5,5,10,1,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0011,Mobile,Europe,3,3,4,2,4,3,3,3,10,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0012,Mobile,Japan/Korea,6,4,2,4,2,3,3,3,6,4,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0013,Mobile,SE Asia,3,3,4,3,5,3,4,4,10,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0014,Mobile,SE Asia,3,5,3,3,4,2,3,3,8,4,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0015,PC,SE Asia,7,4,2,2,2,2,3,4,9,4,It's fine I guess.,other_vague,other_vague,1.0,False
+R0016,Mobile,Europe,1,4,3,3,3,2,5,2,9,1,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0017,PC,SE Asia,3,4,3,1,2,2,3,4,4,2,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0018,Mobile,SE Asia,3,4,4,5,2,2,3,4,8,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0019,Mobile,North America,8,4,3,2,3,3,3,3,8,3,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0020,Mobile,SE Asia,7,2,4,3,3,3,3,3,8,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0021,Mobile,North America,4,3,5,1,3,3,4,5,6,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0022,PC,SE Asia,4,2,3,5,4,4,4,3,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0023,Mobile,Japan/Korea,6,5,3,4,3,4,2,3,9,4,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0024,Mobile,Europe,6,4,3,3,3,3,4,5,5,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0025,Console,SE Asia,6,5,4,2,3,3,3,4,7,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0026,Mobile,Europe,6,3,5,2,2,3,4,4,9,5,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0027,Mobile,Europe,1,2,2,5,2,2,4,3,6,1,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0028,Mobile,North America,7,3,3,4,5,4,4,3,9,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0029,Console,SE Asia,7,2,1,3,3,4,5,3,10,2,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0030,PC,North America,1,3,2,3,3,4,4,4,5,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0031,Mobile,Japan/Korea,5,4,3,3,2,3,2,4,6,5,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0032,Mobile,SE Asia,4,4,5,2,3,3,4,3,6,1,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0033,PC,SE Asia,5,4,5,2,3,2,4,5,7,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0034,PC,North America,5,4,5,3,3,2,5,5,10,2,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0035,Mobile,North America,2,5,2,3,1,1,2,1,5,5,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0036,PC,North America,6,2,2,5,3,4,4,5,7,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0037,Mobile,North America,3,5,3,4,3,3,3,4,5,4,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0038,PC,SE Asia,5,2,3,2,3,2,3,5,8,3,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0039,Mobile,Europe,7,4,2,4,2,2,2,3,7,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0040,Mobile,North America,2,4,3,3,3,1,4,2,10,4,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0041,Mobile,Europe,8,2,2,4,4,4,5,2,10,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0042,Console,Europe,1,4,3,2,3,3,5,3,8,3,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0043,PC,Japan/Korea,6,3,3,2,3,1,5,4,9,3,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0044,PC,North America,4,5,3,3,2,2,5,5,9,1,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0045,PC,Japan/Korea,6,4,2,3,3,1,4,4,9,1,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0046,Mobile,Europe,8,4,3,4,4,4,4,3,6,3,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0047,PC,SE Asia,1,2,2,3,4,1,3,5,8,5,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0048,PC,Japan/Korea,3,2,3,5,4,3,3,4,10,3,Looks nice.,other_vague,other_vague,1.0,False
+R0049,Mobile,North America,8,3,5,1,2,2,3,4,7,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0050,Mobile,Japan/Korea,2,2,3,4,3,3,3,2,5,4,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0051,Mobile,Japan/Korea,4,5,1,2,2,3,2,4,6,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0052,PC,Europe,6,5,4,2,1,3,4,5,10,3,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0053,Mobile,SE Asia,2,3,3,2,5,4,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0054,PC,North America,1,3,3,2,2,4,5,4,10,1,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0055,Mobile,Japan/Korea,1,2,5,2,4,3,3,2,7,2,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0056,Mobile,SE Asia,2,1,2,5,4,4,3,3,9,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0057,Mobile,Japan/Korea,6,3,4,2,3,2,4,4,7,2,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0058,PC,SE Asia,6,2,1,2,5,3,4,5,7,2,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0059,Mobile,SE Asia,8,2,3,5,3,4,3,3,10,4,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0060,Mobile,SE Asia,1,2,3,3,5,3,4,2,6,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0061,Mobile,Japan/Korea,2,4,3,2,3,3,2,1,6,4,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0062,Mobile,Europe,4,3,2,2,4,3,2,3,5,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0063,PC,SE Asia,1,2,2,3,4,3,3,5,7,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0064,PC,Japan/Korea,6,2,3,3,4,4,4,5,5,2,Pretty good overall.,other_vague,other_vague,1.0,False
+R0065,Mobile,North America,3,2,3,4,4,3,4,4,10,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0066,Mobile,Europe,5,5,4,3,3,3,4,1,9,1,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0067,PC,SE Asia,7,2,2,4,4,5,4,3,8,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0068,Mobile,Japan/Korea,6,4,4,3,2,2,2,4,6,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0069,Console,SE Asia,3,3,5,3,3,2,4,4,10,4,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0070,Mobile,SE Asia,4,3,3,5,3,3,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0071,Mobile,SE Asia,2,3,2,5,3,2,3,3,8,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0072,Mobile,Japan/Korea,5,2,4,1,3,3,3,4,6,3,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0073,Mobile,North America,4,3,2,4,5,3,4,2,9,1,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0074,PC,Europe,3,2,5,3,3,3,4,5,7,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0075,Console,North America,8,4,2,4,2,3,5,5,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0076,PC,North America,2,5,3,3,2,1,3,4,9,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0077,Mobile,Europe,2,3,4,3,5,4,4,2,10,1,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0078,PC,North America,3,4,4,2,3,3,4,3,9,3,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0079,PC,SE Asia,5,2,2,5,3,3,3,5,7,4,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0080,Mobile,SE Asia,8,3,2,5,1,2,4,3,10,4,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0081,PC,North America,5,4,3,3,3,3,4,4,6,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0082,Mobile,Europe,3,4,3,3,4,2,2,3,6,4,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0083,PC,North America,7,2,3,5,2,3,5,4,9,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0084,Mobile,North America,1,2,2,5,2,2,3,2,6,2,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0085,Mobile,SE Asia,4,2,2,4,1,2,4,3,10,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0086,Console,Europe,5,4,4,3,3,2,2,4,7,3,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0087,Mobile,Europe,7,3,5,3,2,4,3,2,7,2,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0088,Mobile,North America,5,3,4,2,3,3,4,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0089,Console,Europe,8,3,3,4,5,3,3,5,8,3,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0090,PC,Europe,7,1,3,3,5,2,4,3,8,1,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0091,Mobile,North America,4,2,2,2,4,3,4,3,4,2,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0092,PC,North America,8,2,5,2,3,3,3,5,6,3,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0093,Mobile,North America,2,3,3,5,2,3,4,3,9,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0094,Console,Japan/Korea,6,3,2,3,5,3,3,5,7,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0095,PC,Europe,7,3,4,3,4,3,5,2,10,2,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0096,PC,Japan/Korea,6,4,4,4,4,4,4,4,9,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0097,Mobile,North America,5,1,2,4,2,3,2,2,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0098,Mobile,North America,8,3,3,3,4,4,3,4,8,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0099,Mobile,Europe,5,4,2,4,5,3,3,3,7,4,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0100,Mobile,North America,5,3,3,5,4,3,3,3,7,1,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0101,Console,Europe,4,3,4,3,3,3,4,4,9,3,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0102,PC,Japan/Korea,6,3,5,2,4,3,4,5,8,1,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0103,Console,North America,5,3,3,4,3,1,3,3,10,4,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0104,Mobile,North America,2,3,3,2,5,2,3,3,6,3,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0105,Mobile,Europe,3,3,2,4,3,4,1,3,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0106,PC,Japan/Korea,5,2,3,3,2,4,2,4,6,3,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0107,PC,SE Asia,8,4,2,3,3,3,3,4,5,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0108,Mobile,Europe,5,3,3,3,5,3,4,2,7,2,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0109,Mobile,SE Asia,8,2,3,5,3,3,2,2,4,4,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0110,Mobile,Europe,3,4,3,3,2,2,4,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0111,PC,SE Asia,6,1,3,4,3,2,4,4,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0112,Mobile,North America,2,3,3,5,2,3,3,3,8,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0113,Mobile,SE Asia,4,3,5,2,5,3,4,3,10,1,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0114,Console,SE Asia,8,2,2,3,5,3,4,4,6,3,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0115,Mobile,SE Asia,8,5,2,3,3,3,4,4,8,2,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0116,Mobile,Japan/Korea,2,3,3,5,4,3,4,3,9,2,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0117,PC,North America,4,3,3,2,5,3,3,3,9,3,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0118,PC,SE Asia,6,3,3,4,4,2,3,4,7,5,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0119,Mobile,Europe,1,4,3,3,1,3,4,3,7,1,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0120,Mobile,North America,4,3,2,3,5,2,5,4,10,1,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0121,Mobile,Europe,1,3,2,4,2,3,2,3,6,5,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0122,PC,Japan/Korea,1,2,2,5,3,4,3,5,8,5,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0123,Mobile,Europe,4,3,2,4,3,2,4,2,10,2,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0124,PC,North America,4,4,5,1,3,2,2,3,7,5,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0125,PC,SE Asia,6,3,5,1,3,3,4,4,7,2,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0126,PC,SE Asia,4,3,4,2,1,3,2,2,7,4,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0127,Console,North America,4,3,3,5,3,2,3,4,9,5,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0128,PC,SE Asia,4,3,3,2,5,4,5,3,9,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0129,Mobile,North America,3,2,1,3,4,3,3,4,8,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0130,Console,North America,5,4,3,2,4,3,5,3,10,3,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0131,Mobile,North America,6,2,2,3,4,4,4,3,9,1,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0132,Mobile,North America,7,2,3,5,2,2,2,3,5,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0133,Console,Japan/Korea,2,3,3,2,5,3,4,4,4,4,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0134,PC,Europe,6,4,4,1,2,3,3,3,6,4,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0135,Mobile,Japan/Korea,7,4,2,4,2,4,3,2,7,2,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0136,Mobile,North America,1,4,2,2,4,2,4,2,10,2,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0137,Mobile,North America,2,2,3,3,4,4,4,3,8,3,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0138,PC,Europe,7,1,3,5,3,3,3,3,8,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0139,Mobile,SE Asia,5,5,3,3,3,2,3,5,7,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0140,Mobile,Japan/Korea,3,4,5,2,4,3,3,5,8,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0141,Mobile,North America,4,3,2,3,5,2,4,3,10,2,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0142,Mobile,North America,3,4,4,3,2,3,3,2,6,4,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0143,PC,Japan/Korea,2,4,4,3,5,3,4,3,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0144,Mobile,North America,8,3,4,3,3,3,2,3,6,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0145,Console,Japan/Korea,1,2,5,3,2,3,4,3,9,3,The shop popups felt pushy in the first week.,monetization,monetization,1.0,False
+R0146,Mobile,Japan/Korea,4,3,3,4,5,3,2,3,7,3,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0147,Mobile,Europe,7,2,3,3,5,4,3,3,8,4,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0148,Mobile,SE Asia,8,3,5,3,4,2,5,3,10,1,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0149,PC,SE Asia,3,5,4,3,2,4,3,5,7,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0150,PC,SE Asia,4,2,2,5,3,3,3,3,9,4,Pretty good overall.,other_vague,other_vague,1.0,False
+R0151,Mobile,Europe,3,5,2,2,2,2,4,3,9,3,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0152,Mobile,North America,8,3,3,2,2,3,4,4,7,2,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0153,PC,Europe,3,4,3,3,2,2,5,4,9,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0154,Mobile,SE Asia,1,4,5,3,4,2,3,2,7,2,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0155,Mobile,North America,8,3,3,3,5,3,5,2,8,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0156,Mobile,SE Asia,5,5,2,2,3,3,3,4,6,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0157,Console,North America,4,2,5,3,4,3,4,4,10,3,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0158,Mobile,Japan/Korea,3,3,5,2,3,3,5,3,6,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0159,Mobile,North America,6,5,3,3,4,3,4,3,10,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0160,Mobile,SE Asia,8,4,3,2,1,2,3,4,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0161,PC,Europe,4,3,3,3,5,5,5,4,6,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0162,Mobile,North America,3,3,3,4,2,3,5,4,10,3,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0163,Mobile,Europe,5,3,5,2,3,2,4,3,9,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0164,PC,Europe,3,5,4,4,2,2,5,3,8,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0165,PC,SE Asia,3,4,4,3,1,3,4,5,6,2,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0166,Mobile,North America,6,2,3,4,5,2,3,2,7,3,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0167,Mobile,Europe,8,3,3,4,2,2,3,2,10,2,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0168,PC,Europe,3,2,2,5,1,2,4,5,10,2,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0169,PC,North America,8,3,4,2,3,2,3,4,9,3,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0170,PC,Japan/Korea,4,2,5,3,5,2,4,4,9,2,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0171,PC,North America,1,3,2,3,2,2,3,3,7,4,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0172,PC,SE Asia,5,2,2,5,3,2,4,3,10,2,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0173,Mobile,Europe,8,3,5,2,3,4,4,3,10,2,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0174,Mobile,North America,7,1,2,5,3,3,4,4,9,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0175,PC,Europe,2,5,4,3,2,2,4,5,8,1,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0176,Mobile,SE Asia,6,4,3,4,2,3,3,4,6,2,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0177,Mobile,SE Asia,7,3,3,4,5,3,4,2,8,2,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0178,PC,Japan/Korea,3,3,4,4,4,3,5,3,10,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0179,PC,Europe,2,5,3,4,3,2,5,5,8,3,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0180,PC,SE Asia,1,3,3,5,4,3,4,4,6,2,Looks nice.,other_vague,other_vague,1.0,False
+R0181,Mobile,North America,2,2,5,2,4,3,3,3,9,2,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0182,PC,SE Asia,1,3,3,2,3,3,3,5,8,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0183,Mobile,Japan/Korea,2,4,2,5,3,2,4,3,8,3,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0184,Mobile,SE Asia,7,2,4,3,3,4,3,2,9,2,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0185,Mobile,SE Asia,7,4,3,3,2,2,3,3,7,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0186,PC,North America,3,3,5,2,3,4,5,4,10,1,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0187,Mobile,Japan/Korea,4,3,3,4,1,2,5,4,10,2,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0188,PC,Japan/Korea,3,4,4,4,3,2,4,4,10,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0189,PC,Europe,3,3,2,5,4,2,4,3,8,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0190,PC,Europe,5,2,2,2,5,3,4,5,10,2,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0191,Mobile,Japan/Korea,2,3,4,4,3,2,4,3,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0192,PC,Europe,2,3,3,4,4,2,3,2,10,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0193,Mobile,SE Asia,4,3,3,3,4,5,2,5,5,4,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0194,PC,Japan/Korea,4,3,2,4,3,4,5,4,10,2,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0195,Mobile,SE Asia,8,4,4,3,2,2,4,2,7,2,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0196,Mobile,North America,4,4,2,3,3,3,2,3,6,5,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0197,Mobile,Japan/Korea,3,2,3,4,4,4,4,3,8,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0198,Mobile,North America,3,2,2,4,4,4,3,2,10,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0199,PC,North America,8,3,3,2,5,2,4,4,5,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0200,Mobile,Europe,2,5,1,2,2,2,4,4,8,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0201,Console,North America,6,3,2,3,5,3,4,3,10,2,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0202,PC,SE Asia,6,4,3,3,3,2,5,4,6,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0203,PC,SE Asia,8,4,2,5,2,3,4,4,9,1,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0204,PC,North America,4,5,4,4,2,1,3,5,9,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0205,Mobile,North America,4,3,4,3,5,4,3,1,4,2,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0206,Mobile,North America,2,5,2,3,3,2,3,5,7,4,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0207,Mobile,Japan/Korea,4,3,3,2,5,3,3,3,5,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0208,Mobile,Europe,6,5,3,4,3,4,5,4,9,3,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0209,Mobile,North America,2,3,2,2,5,3,3,3,9,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0210,Mobile,North America,2,1,2,4,5,3,4,2,7,3,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0211,PC,SE Asia,1,3,5,3,3,3,4,3,8,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0212,PC,North America,5,5,4,4,3,2,3,3,7,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0213,Mobile,North America,4,3,4,5,3,3,2,4,7,2,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0214,Mobile,North America,7,4,2,2,3,2,3,4,5,2,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0215,Console,SE Asia,2,2,3,4,4,2,4,3,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0216,Mobile,North America,8,5,4,3,2,2,4,4,10,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0217,Console,SE Asia,3,3,3,5,3,3,3,4,8,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0218,PC,North America,7,4,2,4,3,3,3,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0219,Mobile,SE Asia,3,3,4,3,5,3,3,5,7,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0220,Console,North America,2,3,3,3,5,3,5,4,10,2,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0221,Mobile,North America,3,3,3,3,5,3,4,2,7,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0222,PC,SE Asia,6,4,3,2,3,3,4,3,10,2,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0223,PC,SE Asia,2,4,3,3,3,2,3,5,8,2,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0224,Mobile,Japan/Korea,4,4,5,2,2,1,3,4,5,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0225,PC,North America,1,2,3,4,5,4,4,4,9,3,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0226,Console,North America,6,3,3,5,3,2,3,5,6,3,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0227,PC,SE Asia,7,5,4,2,3,1,5,4,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0228,PC,SE Asia,7,5,2,2,2,4,3,5,5,4,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0229,PC,North America,3,2,3,4,3,3,3,4,8,5,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0230,PC,Japan/Korea,5,5,3,3,3,2,4,4,10,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0231,Mobile,SE Asia,4,3,3,3,3,3,4,3,7,2,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0232,Mobile,SE Asia,1,4,3,3,2,3,4,5,10,1,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0233,PC,Europe,8,5,2,3,3,3,3,3,6,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0234,Mobile,SE Asia,6,3,2,5,2,3,3,2,5,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0235,Mobile,SE Asia,3,3,2,3,5,3,4,3,8,1,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0236,Mobile,SE Asia,4,2,2,3,5,3,4,4,7,4,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0237,Mobile,SE Asia,2,4,3,5,1,2,3,3,9,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0238,Mobile,Japan/Korea,5,3,2,5,3,3,2,4,6,4,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0239,PC,Europe,6,3,4,4,4,3,4,4,10,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0240,Mobile,North America,3,3,5,3,4,2,4,3,6,1,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0241,PC,North America,1,4,1,4,5,2,3,4,4,3,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0242,Mobile,SE Asia,2,3,5,3,4,3,4,3,6,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0243,Mobile,SE Asia,4,3,4,4,4,4,2,3,9,4,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0244,Mobile,North America,3,3,4,2,4,3,4,4,7,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0245,PC,SE Asia,4,5,3,2,2,2,4,4,6,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0246,PC,North America,2,2,5,3,3,3,5,3,10,1,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0247,PC,North America,4,2,3,3,4,3,4,3,8,4,It's fine I guess.,other_vague,other_vague,1.0,False
+R0248,Mobile,Europe,6,4,3,3,3,3,3,2,8,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0249,PC,North America,1,4,5,2,3,4,4,4,10,4,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0250,Mobile,North America,3,5,3,2,1,3,5,3,10,1,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0251,PC,SE Asia,5,3,2,4,3,2,4,3,9,2,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0252,PC,SE Asia,7,3,4,3,4,4,3,4,7,2,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0253,Console,Japan/Korea,4,3,2,2,5,3,5,3,10,2,The shop popups felt pushy in the first week.,monetization,monetization,1.0,False
+R0254,Mobile,SE Asia,2,3,3,5,3,3,3,3,7,3,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0255,Mobile,Japan/Korea,4,2,1,5,3,3,5,2,10,1,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0256,PC,Europe,4,3,2,4,3,2,4,3,5,1,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0257,Mobile,SE Asia,1,2,3,2,4,3,4,3,8,3,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0258,Mobile,North America,1,3,2,5,2,2,3,3,8,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0259,PC,SE Asia,6,3,3,5,3,2,4,3,8,4,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0260,Mobile,Europe,3,3,2,2,3,4,3,4,7,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0261,Mobile,Europe,5,2,2,4,3,2,4,3,10,3,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0262,Console,North America,3,2,1,5,3,4,4,2,9,1,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0263,Mobile,Europe,3,5,2,3,3,4,3,4,5,3,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0264,Console,SE Asia,6,3,3,2,4,3,4,4,9,3,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0265,PC,Europe,1,2,3,4,3,3,5,3,9,2,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0266,Console,North America,3,3,5,2,2,4,4,4,8,2,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0267,PC,Europe,7,3,3,5,3,1,3,4,6,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0268,Console,Japan/Korea,7,1,2,3,4,3,5,2,8,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0269,Mobile,Europe,6,3,5,2,2,2,2,4,4,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0270,Mobile,Europe,1,5,2,3,2,2,2,1,5,4,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0271,Mobile,North America,7,2,3,3,5,2,2,2,5,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0272,Mobile,North America,2,2,3,2,3,2,3,2,8,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0273,Console,SE Asia,6,2,2,4,4,3,5,4,10,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0274,Mobile,SE Asia,6,2,5,3,3,4,3,5,7,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0275,PC,North America,3,2,3,4,2,4,3,3,6,2,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0276,Mobile,Europe,4,2,3,5,4,3,4,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0277,PC,Japan/Korea,3,4,2,3,3,2,3,4,6,4,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0278,PC,Japan/Korea,4,2,3,4,5,5,4,3,10,3,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0279,PC,Europe,3,4,3,5,4,4,4,2,6,2,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0280,PC,Europe,5,3,3,3,4,3,4,5,8,2,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0281,Mobile,Europe,7,3,5,1,2,2,4,4,8,3,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0282,Mobile,Europe,2,4,5,3,3,3,4,4,7,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0283,Console,North America,6,4,3,4,2,2,3,5,9,3,Looks nice.,other_vague,other_vague,1.0,False
+R0284,Mobile,North America,2,3,2,3,3,4,2,3,3,4,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0285,PC,North America,1,3,5,2,4,2,5,4,10,3,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0286,Mobile,SE Asia,3,4,3,4,3,2,2,4,7,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0287,Console,North America,4,4,4,2,3,2,4,3,9,2,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0288,PC,North America,4,3,4,3,2,3,4,5,9,2,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0289,Console,North America,5,5,4,4,3,1,4,4,7,2,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0290,Mobile,North America,5,4,5,2,2,2,2,3,8,4,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0291,PC,North America,3,5,3,3,2,4,3,5,6,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0292,Mobile,North America,2,3,2,3,3,4,4,4,8,3,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0293,Mobile,SE Asia,8,4,4,4,3,4,5,2,8,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0294,PC,North America,3,3,4,3,4,4,4,4,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0295,PC,SE Asia,5,2,2,4,3,3,5,3,9,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0296,PC,Japan/Korea,8,3,2,4,5,3,3,5,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0297,PC,North America,6,5,3,2,2,3,5,4,9,1,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0298,Mobile,SE Asia,3,3,2,3,5,3,3,2,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0299,PC,Japan/Korea,4,2,4,4,3,4,4,4,10,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0300,Mobile,North America,5,5,3,3,3,2,5,3,10,1,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0301,PC,SE Asia,4,5,3,3,1,4,4,3,9,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0302,Mobile,SE Asia,5,1,4,3,4,3,4,4,8,2,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0303,Mobile,North America,5,4,4,3,2,4,3,1,9,4,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0304,Console,Europe,8,3,3,2,4,3,3,3,10,3,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0305,Mobile,North America,1,5,3,3,3,1,2,2,4,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0306,PC,North America,7,2,2,4,3,4,4,4,6,4,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0307,PC,Japan/Korea,4,2,4,2,4,3,5,3,8,1,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0308,PC,Japan/Korea,6,2,2,4,3,2,5,4,9,3,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0309,Mobile,SE Asia,2,3,3,2,2,3,5,3,8,2,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0310,PC,SE Asia,2,4,2,4,3,3,3,4,8,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0311,Mobile,SE Asia,6,2,5,2,4,3,3,4,8,3,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0312,Mobile,Japan/Korea,7,3,2,5,2,3,2,2,7,2,Pretty good overall.,other_vague,other_vague,1.0,False
+R0313,Console,Japan/Korea,4,2,1,5,2,4,3,3,8,3,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0314,Console,North America,6,2,5,3,3,2,5,3,10,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0315,PC,North America,8,2,4,3,2,4,3,4,8,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0316,PC,North America,6,3,4,3,3,3,4,5,9,2,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0317,Mobile,SE Asia,8,4,3,4,4,3,4,3,9,2,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0318,Console,North America,1,5,3,3,3,4,4,5,9,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0319,PC,SE Asia,4,3,2,5,3,4,5,2,9,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0320,Mobile,North America,4,3,5,3,3,3,4,3,9,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0321,Mobile,Japan/Korea,1,4,3,3,4,2,1,2,9,5,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0322,Mobile,Europe,5,3,4,5,3,4,2,2,4,4,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0323,PC,Europe,4,2,2,4,4,4,4,3,9,2,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0324,Mobile,North America,4,5,3,3,3,2,2,3,7,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0325,Mobile,North America,7,3,4,4,1,3,4,3,10,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0326,PC,Europe,6,2,2,4,3,2,5,4,10,1,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0327,PC,SE Asia,4,3,3,4,5,4,5,4,10,2,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0328,PC,North America,6,3,4,3,2,2,4,4,4,2,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0329,PC,North America,6,3,5,2,2,3,5,2,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0330,Console,North America,8,3,3,3,5,3,5,3,8,1,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0331,PC,North America,5,3,1,5,3,3,4,5,9,4,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0332,Console,North America,8,2,5,1,4,3,5,4,10,1,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0333,PC,SE Asia,8,3,4,3,2,3,4,5,9,1,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0334,Console,Europe,8,3,5,2,3,3,4,4,8,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0335,PC,North America,4,5,3,2,3,2,4,2,10,2,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0336,PC,SE Asia,7,2,2,4,4,4,5,2,7,1,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0337,Mobile,North America,1,3,2,1,2,3,2,2,6,4,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0338,Mobile,Europe,5,3,2,4,4,2,3,3,7,2,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0339,Mobile,Japan/Korea,3,2,5,2,3,4,2,2,5,3,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0340,Mobile,SE Asia,6,2,2,5,3,3,5,3,10,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0341,Console,SE Asia,5,4,3,3,3,3,4,4,10,4,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0342,PC,North America,3,2,2,4,3,3,2,4,7,5,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0343,Mobile,Japan/Korea,7,3,4,1,4,3,4,3,10,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0344,Mobile,Japan/Korea,3,2,5,2,3,2,5,5,10,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0345,Mobile,SE Asia,7,3,3,3,4,3,3,4,8,3,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0346,Mobile,Japan/Korea,1,2,4,3,3,2,3,4,8,4,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0347,PC,SE Asia,3,3,4,2,3,3,2,4,5,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0348,Mobile,Europe,7,2,3,5,2,3,3,2,5,4,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0349,Mobile,SE Asia,6,4,2,4,3,2,4,3,10,2,The shop popups felt pushy in the first week.,monetization,monetization,1.0,False
+R0350,Mobile,North America,3,3,4,3,1,3,4,2,10,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0351,Mobile,North America,6,4,3,2,1,3,3,4,8,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0352,PC,North America,1,4,3,3,3,2,4,4,9,1,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0353,Mobile,SE Asia,2,3,2,5,4,3,3,4,6,2,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0354,Console,Japan/Korea,3,5,4,2,2,1,3,4,8,3,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0355,Mobile,North America,3,4,2,2,4,3,4,3,8,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0356,Mobile,North America,8,3,4,5,4,3,2,3,6,3,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0357,PC,Europe,7,3,5,2,3,3,4,4,7,3,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0358,Console,Japan/Korea,5,3,5,1,3,4,5,4,10,3,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0359,Mobile,North America,2,4,3,2,1,2,3,3,4,2,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0360,Mobile,Europe,1,3,2,4,4,3,3,2,7,3,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0361,Mobile,North America,1,5,3,3,3,2,4,5,10,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0362,PC,SE Asia,3,5,3,2,2,1,4,3,9,3,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0363,Mobile,North America,6,3,2,2,5,4,5,4,10,2,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0364,PC,SE Asia,1,2,3,3,3,4,4,3,8,3,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0365,PC,SE Asia,3,3,3,5,5,4,5,5,10,3,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0366,Mobile,Japan/Korea,2,2,1,5,3,4,3,2,4,4,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0367,Mobile,Europe,4,3,5,2,2,3,2,4,5,5,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0368,Mobile,Europe,8,2,5,4,3,2,5,3,9,3,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0369,Mobile,SE Asia,3,3,4,4,5,3,2,2,7,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0370,PC,Europe,1,4,1,3,5,2,5,5,8,3,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0371,Mobile,SE Asia,3,5,3,4,3,2,4,3,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0372,Mobile,Europe,6,4,4,3,3,2,3,3,9,1,Looks nice.,other_vague,other_vague,1.0,False
+R0373,Mobile,North America,4,2,3,4,4,3,3,5,9,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0374,PC,North America,6,4,5,2,3,3,4,5,10,1,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0375,Mobile,Japan/Korea,8,4,4,2,1,2,4,2,10,2,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0376,PC,Europe,4,3,3,3,3,2,3,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0377,PC,North America,5,3,4,3,2,2,3,4,9,5,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0378,PC,North America,7,4,4,2,2,2,4,3,10,3,It's fine I guess.,other_vague,other_vague,1.0,False
+R0379,PC,SE Asia,4,1,2,5,3,3,3,4,4,4,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0380,Mobile,Europe,5,3,2,4,3,2,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0381,Mobile,SE Asia,4,4,2,3,3,2,5,4,10,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0382,PC,North America,6,3,3,2,2,3,5,3,9,1,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0383,PC,SE Asia,1,3,2,4,2,3,2,3,6,3,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0384,PC,North America,7,4,4,3,3,2,4,4,8,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0385,PC,Europe,6,3,3,5,2,2,4,4,9,2,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0386,Mobile,North America,6,4,5,3,2,3,3,4,8,4,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0387,PC,North America,7,3,4,5,2,2,4,4,10,2,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0388,Mobile,North America,5,5,3,3,2,2,5,2,9,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0389,Mobile,North America,5,2,3,3,5,3,3,4,7,5,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0390,PC,North America,1,3,2,3,5,3,3,5,9,3,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0391,Mobile,North America,6,3,3,5,3,3,3,1,8,5,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0392,Mobile,SE Asia,6,3,2,3,3,4,1,4,8,5,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0393,PC,SE Asia,3,3,3,3,2,3,2,4,6,4,It's fine I guess.,other_vague,other_vague,1.0,False
+R0394,PC,SE Asia,8,2,3,5,3,3,3,4,7,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0395,Mobile,Europe,5,1,3,5,4,3,2,1,9,5,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0396,PC,Europe,2,4,3,4,3,4,2,4,8,4,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0397,Mobile,North America,8,3,5,3,3,2,5,2,9,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0398,PC,SE Asia,8,3,3,5,5,3,5,2,6,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0399,PC,North America,1,2,1,5,3,2,4,4,9,3,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0400,Console,Europe,3,2,5,3,3,3,3,4,8,1,The shop popups felt pushy in the first week.,monetization,monetization,1.0,False
+R0401,Mobile,Japan/Korea,5,3,5,2,3,2,5,4,9,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0402,Mobile,Europe,6,5,4,2,2,1,5,4,8,1,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0403,PC,North America,5,2,4,2,5,5,3,3,8,4,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0404,PC,North America,2,2,3,3,4,5,5,3,10,2,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0405,Mobile,SE Asia,2,4,2,3,2,1,3,3,6,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0406,Mobile,SE Asia,8,2,5,2,3,2,4,5,10,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0407,Console,Europe,1,4,5,3,2,2,5,5,10,3,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0408,PC,SE Asia,1,4,3,2,1,2,4,5,9,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0409,Console,North America,6,4,3,4,3,3,5,5,10,4,Looks nice.,other_vague,other_vague,1.0,False
+R0410,Console,North America,6,5,4,4,3,2,4,4,8,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0411,Mobile,Europe,1,3,5,4,3,3,5,4,10,2,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0412,PC,Europe,7,3,3,3,4,4,3,4,9,4,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0413,PC,North America,2,4,3,3,1,2,4,2,6,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0414,PC,Japan/Korea,6,3,4,2,3,5,3,4,7,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0415,Mobile,Europe,8,3,4,3,2,4,3,3,7,5,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0416,PC,North America,8,3,5,2,3,2,5,4,10,1,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0417,Mobile,North America,2,2,3,4,2,4,2,3,9,4,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0418,Mobile,North America,7,3,3,3,3,2,2,4,7,4,Pretty good overall.,other_vague,other_vague,1.0,False
+R0419,Mobile,North America,1,2,3,4,3,2,2,3,6,3,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0420,PC,SE Asia,6,4,3,5,3,3,4,5,8,1,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0421,PC,North America,8,3,3,3,5,3,5,4,10,2,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0422,Mobile,North America,6,4,4,2,3,3,4,2,7,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0423,Mobile,Japan/Korea,8,5,1,4,2,4,4,2,7,1,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0424,Mobile,North America,3,2,3,2,4,3,3,4,7,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0425,Mobile,Japan/Korea,4,3,5,2,5,4,4,3,9,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0426,Mobile,SE Asia,6,4,4,4,3,2,4,4,8,2,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0427,PC,Japan/Korea,7,3,3,2,3,3,5,4,10,2,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0428,PC,SE Asia,1,3,4,2,2,2,2,3,5,5,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0429,Mobile,Europe,6,3,2,5,3,3,4,1,8,2,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0430,Mobile,Europe,5,5,2,3,1,2,3,4,5,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0431,PC,Europe,7,4,4,2,2,2,3,4,10,2,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0432,PC,SE Asia,4,3,3,3,2,3,3,5,9,3,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0433,PC,SE Asia,5,4,3,3,2,3,4,4,8,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0434,PC,North America,1,5,4,3,4,2,3,3,9,3,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0435,Mobile,SE Asia,5,5,4,2,2,4,4,3,9,3,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0436,Mobile,North America,2,2,2,5,3,3,4,3,8,3,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0437,Mobile,Japan/Korea,6,3,2,5,4,4,4,2,9,1,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0438,PC,Europe,1,2,2,5,3,3,4,4,8,4,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0439,PC,Japan/Korea,6,4,4,4,1,2,5,4,10,4,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0440,Mobile,SE Asia,4,2,2,5,2,3,5,3,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0441,Mobile,Europe,5,4,2,2,1,3,3,2,8,2,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0442,PC,SE Asia,7,2,3,5,3,2,3,4,8,4,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0443,Console,SE Asia,7,4,4,2,2,2,5,5,10,2,The cast is lovable and I'm hooked on where it's going.,story_characters,other_vague,1.0,False
+R0444,PC,North America,1,3,1,5,3,3,3,4,10,4,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0445,Mobile,Europe,4,5,3,2,3,2,2,2,7,5,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0446,Mobile,SE Asia,2,2,3,4,3,2,3,2,7,2,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0447,PC,North America,6,5,3,3,3,1,5,3,10,2,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0448,Mobile,Japan/Korea,1,3,5,3,3,3,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0449,PC,North America,2,3,2,4,5,3,3,4,8,3,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0450,PC,North America,4,5,3,3,3,2,5,4,10,2,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0451,Console,North America,6,4,3,1,2,2,5,4,9,2,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0452,Mobile,SE Asia,8,2,3,4,2,3,4,3,10,4,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0453,Console,North America,1,3,5,2,3,2,4,4,5,1,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0454,Mobile,Japan/Korea,8,3,5,3,3,3,4,4,10,1,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0455,Mobile,Europe,5,5,2,4,2,2,4,4,10,2,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0456,Mobile,Europe,1,1,2,3,4,3,4,3,8,2,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0457,Mobile,Europe,2,2,4,3,5,2,4,5,7,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0458,Mobile,SE Asia,5,3,3,1,2,3,4,4,7,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0459,PC,Europe,4,5,3,2,2,2,4,4,9,3,Looks nice.,other_vague,other_vague,1.0,False
+R0460,Mobile,Europe,5,3,5,2,1,2,4,3,8,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0461,PC,North America,1,4,3,3,5,4,4,3,8,1,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0462,Mobile,North America,1,3,3,4,5,4,3,3,6,3,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0463,PC,North America,6,2,2,2,5,4,2,5,10,1,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0464,Console,SE Asia,5,3,3,4,5,3,2,5,5,4,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0465,Mobile,North America,7,5,3,2,2,2,2,5,9,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0466,PC,SE Asia,4,3,4,2,2,2,3,5,6,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0467,PC,Japan/Korea,6,4,5,3,3,3,4,4,5,3,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0468,Mobile,SE Asia,5,3,4,3,1,3,4,3,8,1,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0469,PC,SE Asia,1,3,2,4,2,4,4,4,9,2,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0470,Mobile,Japan/Korea,1,2,3,4,2,3,2,5,9,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0471,Mobile,Europe,3,2,2,5,3,4,3,3,5,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0472,Mobile,Europe,2,4,3,5,2,4,3,2,6,4,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0473,Mobile,Japan/Korea,3,3,4,4,3,2,3,4,8,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0474,Mobile,North America,5,3,3,3,5,2,3,3,6,3,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0475,PC,Europe,1,3,3,3,1,3,4,3,9,3,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0476,Mobile,North America,5,5,3,4,2,3,3,1,2,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0477,Mobile,North America,4,4,5,1,3,3,4,3,6,4,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0478,Mobile,Europe,4,2,3,4,4,3,2,4,5,3,I kept getting lost on what the game wanted from me.,tutorial_clarity,other_vague,1.0,False
+R0479,Mobile,North America,4,3,3,3,4,3,4,2,8,1,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0480,Mobile,Japan/Korea,7,5,2,2,2,2,3,4,6,3,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0481,PC,SE Asia,1,4,3,4,1,2,3,5,5,3,Felt like I was watching more than playing for the first evening.,pacing,other_vague,1.0,False
+R0482,PC,North America,4,4,2,3,2,3,4,5,8,2,Honestly can't tell what's worth paying for.,monetization,other_vague,1.0,False
+R0483,Mobile,Japan/Korea,5,3,2,2,4,3,4,4,10,4,Looks nice.,other_vague,other_vague,1.0,False
+R0484,Mobile,North America,3,3,5,2,3,2,3,4,10,3,"Not clear how character upgrades work, had to look it up online.",tutorial_clarity,tutorial_clarity,0.5,True
+R0485,PC,Japan/Korea,7,3,3,5,2,3,4,5,6,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0486,Mobile,SE Asia,6,4,2,3,2,3,4,3,8,3,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0487,Mobile,Europe,4,3,5,1,2,2,2,2,6,4,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0488,Console,North America,4,2,3,4,4,3,5,3,10,2,Looks nice.,other_vague,other_vague,1.0,False
+R0489,PC,SE Asia,8,3,2,5,3,4,3,4,6,4,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0490,PC,North America,6,5,1,4,2,2,5,4,10,3,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0491,Mobile,SE Asia,8,3,5,2,4,2,3,5,8,4,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0492,PC,Europe,5,5,4,3,3,3,3,4,9,4,It's fine I guess.,other_vague,other_vague,1.0,False
+R0493,PC,Japan/Korea,6,3,3,3,4,4,5,3,10,3,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0494,Mobile,North America,7,2,3,5,2,3,3,3,8,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0495,PC,North America,5,3,4,2,3,2,4,2,9,3,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0496,Mobile,North America,1,2,4,2,3,3,5,3,9,5,Pretty good overall.,other_vague,other_vague,1.0,False
+R0497,Mobile,Japan/Korea,4,2,5,2,2,4,3,4,9,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0498,PC,North America,6,3,5,2,3,3,5,5,10,1,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0499,Mobile,Europe,7,4,3,2,4,3,3,3,8,3,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0500,Console,North America,1,2,3,2,4,3,3,5,6,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0501,Mobile,North America,2,3,3,3,5,3,3,3,7,2,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0502,Console,SE Asia,8,3,2,3,3,2,4,4,8,2,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0503,Mobile,Europe,5,3,2,4,4,4,4,5,8,4,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0504,Mobile,Europe,8,5,1,2,3,1,2,3,5,4,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0505,PC,North America,6,4,4,2,3,3,4,3,9,4,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0506,Mobile,SE Asia,5,3,4,3,2,2,5,3,9,3,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0507,Mobile,Europe,4,4,4,2,3,4,3,3,7,3,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0508,Mobile,North America,2,3,2,4,3,3,2,3,5,5,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0509,PC,Japan/Korea,6,4,2,3,2,2,5,5,10,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0510,Mobile,North America,5,3,2,5,3,4,2,3,5,3,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0511,Mobile,Japan/Korea,5,3,3,3,3,3,2,3,7,3,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0512,Mobile,Japan/Korea,5,3,2,3,4,4,4,4,9,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0513,Mobile,Japan/Korea,8,3,2,2,3,2,3,3,9,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0514,Mobile,North America,6,3,4,2,2,3,4,4,7,3,Camera controls fought me during fights.,ui_controls,ui_controls,0.6666666666666666,False
+R0515,PC,Japan/Korea,6,2,4,4,2,3,3,3,9,2,Pretty good overall.,other_vague,other_vague,1.0,False
+R0516,Mobile,Japan/Korea,4,2,4,2,3,2,2,4,6,4,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0517,Mobile,Europe,3,4,3,4,1,4,2,3,7,3,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0518,PC,Europe,1,4,4,3,3,2,4,5,7,2,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0519,Mobile,North America,2,4,4,2,3,3,4,3,9,2,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0520,PC,Europe,5,2,3,3,3,4,3,4,8,4,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0521,Mobile,Japan/Korea,7,4,3,2,1,2,3,2,9,1,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0522,PC,North America,2,3,4,1,2,2,4,4,10,2,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0523,PC,Europe,3,3,4,1,3,3,4,4,9,4,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0524,Mobile,North America,3,2,5,3,3,5,3,3,7,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0525,PC,Europe,5,3,3,3,5,4,4,4,10,2,I'm worried about spending too much chasing one character.,monetization,story_characters,0.5,True
+R0526,Mobile,Japan/Korea,5,4,2,3,2,1,4,1,9,2,It's fine I guess.,other_vague,other_vague,1.0,False
+R0527,PC,North America,2,4,3,4,3,3,5,3,10,1,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0528,Mobile,Europe,7,2,4,3,4,3,3,4,8,2,Starter bundles seem decent but the value wasn't clear.,monetization,monetization,1.0,False
+R0529,Mobile,North America,8,5,3,2,4,2,3,2,6,4,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0530,Mobile,Europe,5,4,4,2,3,2,3,3,9,1,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0531,PC,North America,2,3,5,3,3,3,3,4,9,1,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0532,Mobile,Europe,6,3,1,2,3,2,3,3,8,2,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0533,Mobile,SE Asia,1,2,4,3,4,4,4,3,8,1,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0534,PC,North America,1,2,2,5,3,2,4,4,7,3,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0535,PC,SE Asia,1,4,5,3,2,3,4,2,8,3,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0536,Console,SE Asia,5,2,2,4,3,4,3,5,9,3,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0537,Console,North America,7,3,3,2,4,4,3,4,7,2,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0538,Mobile,Europe,7,2,4,3,5,4,4,1,8,3,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0539,Mobile,North America,4,2,3,3,3,3,3,1,8,2,Download size was huge for what I got up front.,performance_technical,performance_technical,1.0,False
+R0540,PC,SE Asia,4,3,5,1,3,3,5,4,8,4,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0541,PC,Japan/Korea,4,3,3,4,3,3,4,3,8,2,Looks nice.,other_vague,other_vague,1.0,False
+R0542,Mobile,Japan/Korea,5,2,3,4,3,2,4,3,6,1,It's fine I guess.,other_vague,other_vague,1.0,False
+R0543,PC,SE Asia,2,3,3,3,4,3,4,3,9,4,The tutorial popups came too fast and I forgot half of them.,tutorial_clarity,tutorial_clarity,1.0,False
+R0544,Mobile,Japan/Korea,1,5,4,2,3,3,5,5,10,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0545,Mobile,Europe,8,3,3,4,3,1,4,4,9,1,"Winning felt effortless, no challenge at all.",combat_difficulty,other_vague,1.0,False
+R0546,PC,Japan/Korea,7,5,2,3,2,3,3,3,6,3,Game crashed twice during the first session.,performance_technical,performance_technical,1.0,False
+R0547,Mobile,North America,4,3,2,4,5,4,3,4,7,4,The menus feel cramped on my phone screen.,ui_controls,ui_controls,1.0,False
+R0548,Mobile,SE Asia,3,3,3,4,4,2,4,3,8,2,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0549,PC,North America,7,4,4,3,4,2,3,4,8,2,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0550,PC,North America,6,3,2,4,2,2,4,5,8,4,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
+R0551,Mobile,Japan/Korea,1,3,3,2,2,1,4,3,10,2,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0552,PC,North America,2,3,3,3,5,3,4,3,10,1,Waiting forever between zones.,performance_technical,other_vague,1.0,False
+R0553,PC,Japan/Korea,2,5,3,2,3,3,3,5,6,4,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0554,PC,Japan/Korea,8,3,4,4,3,3,4,5,7,3,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0555,Mobile,SE Asia,8,5,3,2,3,3,3,3,6,5,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0556,PC,North America,4,4,1,5,3,3,3,4,4,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0557,Mobile,Japan/Korea,7,2,5,1,3,2,5,5,8,3,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0558,Mobile,SE Asia,2,2,3,4,5,3,4,3,10,1,It's fine I guess.,other_vague,other_vague,1.0,False
+R0559,Mobile,Japan/Korea,2,4,2,3,5,2,2,4,8,4,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0560,Mobile,SE Asia,5,4,3,2,3,3,4,2,10,3,Felt nudged to open my wallet early.,monetization,other_vague,1.0,False
+R0561,Mobile,North America,3,2,3,5,4,3,2,3,8,4,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0562,Mobile,Europe,4,4,4,2,3,3,5,5,10,2,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0563,Mobile,Europe,7,2,2,5,4,3,2,4,8,2,Looks nice.,other_vague,other_vague,1.0,False
+R0564,PC,North America,7,3,4,3,2,3,4,5,8,2,Not sure what the pull rates really mean for me.,monetization,monetization,1.0,False
+R0565,PC,North America,6,5,4,3,2,2,4,4,7,3,Too many unskippable cutscenes at the start.,pacing,pacing,1.0,False
+R0566,PC,SE Asia,6,3,3,5,4,2,4,4,9,2,Runs choppy on my device after a while.,performance_technical,other_vague,1.0,False
+R0567,Mobile,Japan/Korea,4,5,2,3,1,2,2,4,10,5,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0568,PC,SE Asia,2,4,3,2,2,2,4,4,10,3,Too many systems explained at once in the first hour.,tutorial_clarity,tutorial_clarity,1.0,False
+R0569,PC,SE Asia,1,3,5,2,4,2,5,4,9,3,I love the characters and want to know more about their backstories.,story_characters,story_characters,1.0,False
+R0570,PC,Japan/Korea,8,2,2,5,3,2,3,3,7,2,I couldn't tell why I lost the first elite fight.,combat_difficulty,combat_difficulty,1.0,False
+R0571,PC,North America,1,3,5,2,2,3,5,3,9,1,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0572,Mobile,Japan/Korea,4,2,3,4,3,3,3,3,7,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0573,Mobile,SE Asia,3,2,2,5,4,3,2,2,8,4,Everything is crammed together and hard to tap accurately.,ui_controls,other_vague,1.0,False
+R0574,PC,SE Asia,3,5,3,3,3,2,4,4,9,3,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0575,Mobile,SE Asia,4,2,4,3,3,3,3,3,7,4,My phone gets hot and the frame rate drops in cities.,performance_technical,performance_technical,1.0,False
+R0576,Mobile,Japan/Korea,8,2,2,5,4,2,3,4,7,3,Pretty good overall.,other_vague,other_vague,1.0,False
+R0577,Mobile,Europe,5,4,3,2,3,2,4,2,9,2,"Great writing, I teared up at the first chapter.",story_characters,other_vague,1.0,False
+R0578,PC,Europe,6,4,4,2,3,3,5,4,7,3,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0579,PC,North America,7,2,2,5,2,4,5,5,9,3,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0580,PC,SE Asia,3,4,5,2,2,2,4,3,6,3,Touch controls for climbing and gliding were fiddly.,ui_controls,ui_controls,1.0,False
+R0581,Mobile,Europe,4,2,2,3,1,4,3,4,6,3,Early fights are too easy to feel rewarding.,combat_difficulty,combat_difficulty,1.0,False
+R0582,PC,North America,4,3,2,3,4,3,2,3,6,5,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0583,PC,Europe,2,5,2,3,3,3,4,3,8,2,I just wanted to get into the game already.,pacing,other_vague,1.0,False
+R0584,Mobile,SE Asia,6,3,5,2,3,2,4,4,10,3,Moving around felt clunky with my thumbs.,ui_controls,other_vague,1.0,False
+R0585,PC,North America,6,3,3,4,2,3,5,4,10,2,Character writing is the best part so far.,story_characters,story_characters,1.0,False
+R0586,Mobile,North America,6,3,3,3,5,4,3,3,8,4,I didn't understand what the first quests wanted me to do.,tutorial_clarity,tutorial_clarity,1.0,False
+R0587,Mobile,Japan/Korea,7,3,4,3,4,3,4,2,10,4,Voice acting and dialogue pulled me in.,story_characters,story_characters,1.0,False
+R0588,PC,Europe,4,3,5,3,2,2,3,4,8,4,"Not sure yet, still trying it out.",other_vague,other_vague,1.0,False
+R0589,PC,North America,4,5,3,3,2,3,4,5,6,3,Loading times between areas are too long.,performance_technical,performance_technical,1.0,False
+R0590,Mobile,SE Asia,5,5,4,3,3,2,4,5,9,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0591,Mobile,Europe,5,5,4,3,3,3,3,3,5,3,Buttons are tiny and I kept hitting the wrong one.,ui_controls,ui_controls,1.0,False
+R0592,PC,Europe,4,4,3,3,1,1,3,3,7,3,Progression felt slow in the first few days.,pacing,pacing,1.0,False
+R0593,Mobile,SE Asia,7,3,5,2,3,3,4,3,9,4,The story hook was strong and made me keep playing.,story_characters,story_characters,1.0,False
+R0594,PC,SE Asia,3,2,2,5,4,2,5,4,10,2,Took me ages to figure out where I was supposed to go next.,tutorial_clarity,other_vague,1.0,False
+R0595,PC,Japan/Korea,1,2,2,5,3,3,4,2,7,3,Boss difficulty spiked suddenly with no warning.,combat_difficulty,combat_difficulty,1.0,False
+R0596,PC,North America,5,2,2,5,2,2,4,5,10,1,Combat is fun but team building advice is missing.,combat_difficulty,combat_difficulty,1.0,False
+R0597,PC,Europe,4,2,5,3,3,2,3,4,7,3,The opening drags before I get to actually play.,pacing,pacing,1.0,False
+R0598,Console,Japan/Korea,8,5,3,3,3,3,3,5,5,3,I wanted to explore but the story kept pulling me back on rails.,pacing,pacing,0.5,True
+R0599,PC,SE Asia,8,2,2,3,5,3,4,5,10,2,Looks nice.,other_vague,other_vague,1.0,False
+R0600,PC,SE Asia,8,5,3,2,2,3,5,3,10,2,Got stomped out of nowhere and had no idea what went wrong.,combat_difficulty,other_vague,1.0,False
