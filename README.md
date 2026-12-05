@@ -16,7 +16,6 @@ research plan → survey design → segmentation and statistics → AI-assisted 
 |---|---|
 | Own a study end to end (stakeholders, needs, method, execution, analysis, report) | [`research_plan.md`](research_plan.md), [`reports/findings_report.md`](reports/findings_report.md) |
 | Choose the right method for the question, and say why | Method table in the research plan (survey → coding → moderated sessions → telemetry) |
-| Instrument design | [`instruments/survey.md`](instruments/survey.md), [`instruments/interview_guide.md`](instruments/interview_guide.md) |
 | Player psychology and segmentation | Motivation-based segments in [`src/analyze.py`](src/analyze.py) |
 | Rigorous analysis (effect sizes, CIs, non-parametric tests for ordinal data) | [`src/analyze.py`](src/analyze.py) |
 | Industry and competitor analysis | [`docs/competitor_analysis_framework.md`](docs/competitor_analysis_framework.md) |
