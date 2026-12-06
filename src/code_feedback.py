@@ -9,7 +9,7 @@ The workflow mirrors good practice for AI-assisted qualitative analysis:
 
 Usage
   python src/code_feedback.py --method rules            # no API key needed
-  python src/code_feedback.py --method llm              # needs ANTHROPIC_API_KEY (pip install anthropic)
+  python src/code_feedback.py --method llm              # needs DEEPSEEK_API_KEY (pip install openai)
 
 IMPORTANT: in this demo the "human" labels are the generator's hidden `true_theme` column,
 standing in for a hand-coded sample. In a real study you would code the validation sample yourself.
@@ -56,32 +56,63 @@ def code_rules(text: str) -> tuple[str, float]:
     return best, hits[best] / total
 
 
-def code_llm(texts: list[str], batch: int = 25) -> list[tuple[str, float]]:
-    """LLM coder. Returns (theme, confidence) per comment; temperature 0 for reproducibility."""
-    import anthropic  # imported lazily so the rules path works without the package
+def code_llm(texts: list[str], batch: int = 25, retries: int = 2) -> list[tuple[str, float]]:
+    """
+    LLM coder using DeepSeek's OpenAI-compatible API.
 
-    client = anthropic.Anthropic()
-    model = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
+    Model: `deepseek-flash`, the cheaper of the two models on the pricing page
+    (https://api-docs.deepseek.com/quick_start/pricing/). Override with DEEPSEEK_MODEL.
+    Thinking mode is switched off: classification doesn't need chain-of-thought, it costs
+    more output tokens, and `temperature` is ignored while thinking is on.
+    JSON mode (response_format=json_object) must return a top-level object, hence the {"results": [...]} wrapper.
+    Per the docs, unparseable JSON comes back as blank content, so blank/invalid responses are retried.
+    """
+    from openai import OpenAI  # imported lazily so the rules path works without the package
+
+    client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"],
+                    base_url=os.environ.get("DEEPSEEK_BASE_URL", "https://api.deepseek.com"))
+    model = os.environ.get("DEEPSEEK_MODEL", "deepseek-flash")
     codebook = "\n".join(f"- {k}: {v}" for k, v in CODEBOOK.items())
     system = (
-        "You are a careful qualitative coder for game user research. Assign EACH comment exactly one theme "
-        "from the codebook. Use other_vague only when no theme applies. Respond with JSON only: "
-        '[{"id": <int>, "theme": "<theme>", "confidence": <0-1>}, ...]. No prose, no markdown fences.\n\n'
+        "You are a careful qualitative coder for game user research. Assign EACH numbered comment exactly one "
+        "theme from the codebook. Use other_vague only when no theme applies. Output valid json only, in this "
+        "format, with one entry per input comment:\n"
+        '{"results": [{"id": 0, "theme": "pacing", "confidence": 0.85}, {"id": 1, "theme": "ui_controls", "confidence": 0.7}]}\n'
+        "confidence is your certainty from 0 to 1.\n\n"
         f"Codebook:\n{codebook}"
     )
+
+    def call(chunk: list[str]) -> dict:
+        user = "\n".join(f"{j}: {t}" for j, t in enumerate(chunk))
+        for attempt in range(retries + 1):
+            resp = client.chat.completions.create(
+                model=model,
+                messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+                response_format={"type": "json_object"},
+                max_tokens=2000,
+                temperature=0,
+                extra_body={"thinking": {"type": "disabled"}},
+            )
+            raw = (resp.choices[0].message.content or "").strip()
+            if raw:  # blank content = model output wasn't valid JSON; retry
+                try:
+                    return {d["id"]: d for d in json.loads(raw)["results"]}
+                except (json.JSONDecodeError, KeyError, TypeError):
+                    pass
+        return {}  # give up on this batch: every item falls back to other_vague / confidence 0 -> human review
+
     results: list[tuple[str, float]] = []
     for i in range(0, len(texts), batch):
         chunk = texts[i:i + batch]
-        user = "\n".join(f"{j}: {t}" for j, t in enumerate(chunk))
-        resp = client.messages.create(model=model, max_tokens=2000, temperature=0, system=system,
-                                      messages=[{"role": "user", "content": user}])
-        raw = "".join(b.text for b in resp.content if b.type == "text")
-        raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
-        parsed = {d["id"]: d for d in json.loads(raw)}
+        parsed = call(chunk)
         for j in range(len(chunk)):
             d = parsed.get(j, {"theme": "other_vague", "confidence": 0.0})
-            theme = d["theme"] if d["theme"] in CODEBOOK else "other_vague"
-            results.append((theme, float(d.get("confidence", 0.5))))
+            theme = d.get("theme") if d.get("theme") in CODEBOOK else "other_vague"
+            try:
+                conf = float(d.get("confidence", 0.5))
+            except (TypeError, ValueError):
+                conf = 0.0
+            results.append((theme, conf))
     return results
 
 
